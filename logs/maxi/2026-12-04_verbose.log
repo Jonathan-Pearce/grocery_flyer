@@ -1,0 +1,262 @@
+=== Maxi Flyer Fetch — 2026-12-04 ===
+Run started : 2026-12-04 08:32:13 UTC
+
+Loaded 208 stores from data/maxi/stores.parquet
+
+Stores loaded: 208
+Loaded store_flyers.parquet (6048 publication entries)
+
+Phase 1: fetching publications per store…
+
+  [21] TEST STORE → no new flyers
+  [3736] Caraquet St-Pierre → ['8251676']
+  [4540] Trois-Rivières → ['8251689']
+  [4541] SHERBROOKE → ['8251678']
+  [4544] L’Ormiere → ['8251678']
+  [4552] Laval Rene Laennec → ['8251681']
+  [4554] Vaudreuil → ['8251689']
+  [4558] Jean Talon → ['8251690']
+  [4559] Granby → ['8251685']
+  [4561] St.Hyacinthe → ['8251689']
+  [4564] Val D'Or → ['8251689']
+  [4565] Varennes → ['8251678']
+  [4669] Marieville 282 Rue Ouellette → ['8251678']
+  [5401] St-Raymond → ['8251678']
+  [5402] Charlesbourg → ['8251689']
+  [5403] Mistassini → ['8251678']
+  [5404] St-Lambert → ['8251678']
+  [5405] Baie Comeau → ['8251678']
+  [7079] George-Muir → ['8251678']
+  [7140] Beauharnois → ['8251678']
+  [7153] Port-Cariter → ['8251678']
+  [7157] Varennes → no new flyers
+  [7209] La Malbaie → ['8251678']
+  [7210] Evain → ['8251678']
+  [7211] Lorraine → ['8251678']
+  [7212] Gatineau Mont Bleu → ['8251681']
+  [7213] Chicoutimi → ['8251689']
+  [7214] Baie D’Urfé → ['8251678']
+  [7215] St-Michel-des-Saints → ['8251678']
+  [7216] Maloney Est → ['8251678']
+  [7218] Sainte-Anne-des-Plaines → ['8251678']
+  [7219] Beauport Seigneurial → ['8251678']
+  [7220] Gaspé → ['8251678']
+  [7221] St-Lin-Laurentides → ['8251689']
+  [7222] Ste-Foy → ['8251678']
+  [7223] Ste-Foy → ['8251678']
+  [7224] Coteau du Lac → ['8251678']
+  [7225] Lévis → ['8251678']
+  [7226] Riviere-du-Loup → ['8251678']
+  [7231] Blainville → ['8251678']
+  [7232] Valleyfield → ['8251685']
+  [7233] Maxi St-Pascal → ['8251678']
+  [7234] St-Urbain → ['8251678']
+  [7495] Cavendish → ['8251687']
+  [7538] Huntington → ['8251678']
+  [7547] Maxi Montreal → ['8251678']
+  [7548] LIEGE → ['8251678']
+  [7549] Maxi Beaubien E → ['8251678']
+  [7550] Laurendeau → ['8251678']
+  [7551] LEBEL SUR QUEVILLON → ['8251678']
+  [7552] SILLERY Rene-Levesque → ['8251678']
+  [7553] Quebec City → ['8251678']
+  [7554] Repentigny → ['8251678']
+  [7555] Granby Leclerc → ['8251678']
+  [7556] Levis → ['8251678']
+  [7557] LaSalle → ['8251686']
+  [7558] Pierrefonds → ['8251688']
+  [7559] Forestville → ['8251678']
+  [7560] Windsor → no new flyers
+  [7561] LENNOXVILLE → ['8251678']
+  [7562] St-Jacques-de-Montcalm → ['8251678']
+  [7563] Maxi Montréal Henri-Bourassa → ['8251678']
+  [7564] Québec City → ['8251678']
+  [7565] Sorel-Tracy → ['8251678']
+  [7566] Hull → ['8251685']
+  [7567] Sherbrooke → ['8251678']
+  [7568] Ville Marie → ['8251678']
+  [7569] Pointe-à-la-Croix → ['8251678']
+  [7570] Sherbrooke → ['8251678']
+  [7571] Maxi @ 1005 Bd Laure, Sept-Îles → ['8251678']
+  [7572] Maxi @ 22 Rue des Flandres → ['8251678']
+  [7573] MTL - Sherbrooke E (Versailles) → ['8251685']
+  [7574] Saguenay → ['8251678']
+  [7575] Sainte Julie → ['8251678']
+  [7577] Maxi Acton Vale → ['8251678']
+  [7657] Contrecoeur → ['8251678']
+  [7945] Windsor → ['8251678']
+  [7946] HOCHELAGA → ['8251678']
+  [7957] Maxi St-Nicolas → ['8251678']
+  [7958] Boisbriand → ['8251678']
+  [7959] MAXI LA POCATIERE → ['8251678']
+  [7960] 7960 STE ADELE → ['8251678']
+  [7969] 7969 → ['8251682']
+  [7972] HENRI-BOURASSA (CHARLESBOURG) → ['8251678']
+  [7976] Maxi Pintendre → ['8251678']
+  [8049] Maxi Les Saules → ['8251678']
+  [8384] Maxi @ 3500, Boul. St-Martin Ouest → ['8251686']
+  [8386] Maxi @ 7605, Maurice Duplessis → ['8251686']
+  [8388] Maxi @ 800, Boul. Maloney Ouest → ['8251685']
+  [8389] Maxi @ 130, Chemin Lepine → ['8251685']
+  [8493] Maxi Sainte-Julie → ['8251678']
+  [8602] Maxi @ 801, route principale, route 117 → ['8251678']
+  [8609] Maxi @ 14 875, boul. Pierrefonds → ['8251681']
+  [8612] Maxi @ 940, chemin Du Sault → ['8251685']
+  [8616] Maxi @ 33, boul. St-Benoit → ['8251678']
+  [8618] Maxi @ 2840, boul. Des Promenades → ['8251678']
+  [8619] Maxi @ 2100, rue Bagot → ['8251678']
+  [8621] Maxi @ 472, 4 ieme Rue Est → ['8251678']
+  [8622] Maxi @ 390, Montee des Pionniers → ['8251681']
+  [8624] Maxi @ 170, Principale sud → ['8251678']
+  [8625] Maxi @ 150, avenue Saint-Alphonse → ['8251678']
+  [8626] Maxi @ 500, Boul. Des Laurentides → ['8251678']
+  [8629] Maxi @ 44, rue Craig → ['8251678']
+  [8630] Maxi @ 3500, rue Laval → ['8251678']
+  [8632] Maxi @ 2535, rue Masson → ['8251681']
+  [8634] Maxi @ 8475, Rue Chartrand → ['8251681']
+  [8635] Maxi @ 355, rue Principale → ['8251684']
+  [8636] Maxi @ 50, Boul. Taschereau → ['8251678']
+  [8641] Maxi @ 124, route 132 ouest → ['8251678']
+  [8643] Maxi @ 114, Boul. St-Jean Baptiste → ['8251681']
+  [8645] Maxi @ 1877, rue Bilodeau → ['8251678']
+  [8648] Maxi @ 7201, rue Laurier → ['8251681']
+  [8649] Maxi @ 350, rue Bouvier → ['8251678']
+  [8652] Maxi @ 1055, Avenue du Pont-Sud → ['8251678']
+  [8653] Maxi @ 595, du Phare Est → ['8251678']
+  [8654] Maxi @ 1005, boul. Laure → ['8251678']
+  [8655] Maxi @ 681, Sainte-Geneviève → ['8251678']
+  [8660] Maxi @ 370, rue St-Jacques → ['8251678']
+  [8661] Maxi @ 6825, Côte-des-Neiges Rd → ['8251687']
+  [8662] Maxi @ 3000, rue Wellington → ['8251678']
+  [8663] Maxi @ 120, boul. Arthabaska Ouest → ['8251678']
+  [8664] Maxi @ 30, rue Racine → ['8251678']
+  [8666] Maxi @ 2650, Avenue de Grand-Mère → ['8251678']
+  [8667] Maxi @ 25, Rue De La Savane → ['8251678']
+  [8668] Maxi @ 199, 25e Avenue → ['8251678']
+  [8673] Maxi @ 6750, Jean-Talon Est → ['8251681']
+  [8675] Maxi @ 8305 rue Papineau → ['8251686']
+  [8676] Maxi @ 552, boul. Wilfrid-Hamel → ['8251678']
+  [8677] Maxi @ 175, Sir Wilfrid Laurier → ['8251678']
+  [8678] Maxi @ 200, Omer-Marcil → ['8251685']
+  [8679] Maxi @ 86 boul. Brien → ['8251686']
+  [8687] Maxi @ 909, Boul Firestone → ['8251678']
+  [8688] Maxi @ 419. boul. Jessop → ['8251678']
+  [8690] Maxi @ 215, boul. de l'Hôtel de Ville → ['8251678']
+  [8691] Maxi @ 150, des Grandes Fourches → ['8251678']
+  [8693] Maxi @ 1601, Boulevard de Périgny → ['8251678']
+  [8694] Maxi @ 1065, boul. Pie XI → ['8251678']
+  [8696] Maxi @ 1201, boul. Duplessis → ['8251685']
+  [8702] Maxi @ 300, Boul St Joseph → ['8251681']
+  [8703] Maxi @ 3025, Portland → ['8251685']
+  [8704] Maxi @ 10200, boul. Pie Ix → ['8251686']
+  [8705] Maxi @ 8200, boul. Lacroix → ['8251678']
+  [8706] Maxi @ 1100, Montée Masson → ['8251681']
+  [8711] Maxi @ 545 chemin Vanier → ['8251681']
+  [8772] Maxi @ 1870, boul. St-Joseph → ['8251685']
+  [8777] Maxi @ 1035 boul du Quartier → ['8251681']
+  [8795] Maxi @ 400, Route 132, suite 100 → ['8251678']
+  [8797] Maxi @ 2925, rue Sherbrooke Est → ['8251681']
+  [8834] Maxi @ 550, boul. St-Laurent Est → ['8251678']
+  [8853] Maxi @ 1083, Curé-Labelle → no new flyers
+  [8856] ST-HILAIRE → ['8251678']
+  [8891] Maxi @ 130, Route Racette → ['8251678']
+  [8900] Maxi @ 2101, rue Dollard, B15 → ['8251681']
+  [8901] Maxi @ 1699, Estimauville → ['8251678']
+  [8904] Maxi @ 101, Taché Ouest → ['8251678']
+  [8906] Maxi @ 1757, Boul Marcel-Laurin → ['8251686']
+  [8907] Maxi @ 92, Cardinal Leger → ['8251686']
+  [8910] Maxi @ 7455, rue Sherbrooke Est → ['8251681']
+  [8911] Maxi @ 3398, boul Taschereau → ['8251681']
+  [8913] Maxi @ 1345, boul. Moody → ['8251681']
+  [8914] Maxi @ 310, Avenue Dorval → ['8251681']
+  [8917] Maxi @ 3150, Remembrance → ['8251681']
+  [8922] Maxi @ 2655, chemin Chambly → ['8251686']
+  [8923] Maxi @ 699, rue Clémenceau → ['8251678']
+  [8924] Maxi @ 900, Boul Grignon → ['8251685']
+  [8926] Maxi @ 1030, boul. Vachon Nord → ['8251678']
+  [8929] Maxi @ 444, boul. Curé-Labelle → ['8251681']
+  [8934] Maxi @ 7900, boul. Cousineau → ['8251686']
+  [8935] Maxi @ 205, 1re Avenue → ['8251678']
+  [8937] Maxi @ 7200, boul. Taschereau → ['8251681']
+  [8939] Maxi @ 50, route Président-Kennedy, St 190 → ['8251678']
+  [8942] Maxi @ 2260, Chemin Gascon → ['8251681']
+  [8944] Maxi @ 255, 3 ieme Rue Est → ['8251678']
+  [8946] Maxi @ 1200, boul. Ducharme → ['8251678']
+  [8947] Maxi @ 2501, boul. du Millénaire → ['8251678']
+  [8950] Maxi @ 520, Fort St-Louis → ['8251678']
+  [8955] Maxi @ 482, route 138 → ['8251678']
+  [8956] Maxi @ 4325, Jean-Talon Est → ['8251686']
+  [8958] Maxi @ 339, Boul Labelle → ['8251686']
+  [8961] Maxi @ 885, 3 rue, Route 167 → ['8251678']
+  [8963] Maxi @ 180, boul. Barrette → ['8251678']
+  [8967] Maxi @ 3399, rue Queen → ['8251678']
+  [8968] Maxi @ 450, boul. Poliquin → ['8251678']
+  [8969] Maxi @ 390 route 117 → ['8251678']
+  [8971] Maxi @ 1000 Suite 6, boul. du Séminaire → ['8251678']
+  [8973] Maxi @ 3880, Boul. Harvey → ['8251685']
+  [8974] Maxi @ 805, boul. Frontenac Est → ['8251678']
+  [8975] Maxi @ 15 000, rue St-Louis → ['8251678']
+  [8976] Maxi @ 2090 Boulevard des Laurentides → ['8251686']
+  [8981] Maxi @ 1220 boul Louis-XIV → ['8251678']
+  [8983] Maxi @ 70, rue Dufferin → ['8251678']
+  [8984] Drummondville → ['8251678']
+  [8985] Maxi @ 570, boul. Laflèche → ['8251678']
+  [8987] Maxi @ 12 780, rue Sherbrooke Est → ['8251681']
+  [8988] Maxi @ 1643, boul. D'Youville → ['8251678']
+  [8989] Maxi @ 845, Avenue Du Pont-Nord → ['8251678']
+  [8993] Maxi @ 320, rue Barkoff → ['8251678']
+  [8994] Maxi @ 7081, Newman → no new flyers
+  [8995] Maxi @ 6381, Route Transcanadienne → ['8251686']
+  [8996] Maxi @ 5875, boul. Jean XXIII → ['8251678']
+  [9491] Maxi Bernard → ['8251678']
+  [9492] Bois-des-filions → ['8251681']
+  [9528] Sainte-Catherine → ['8251678']
+  [9569] Mont-Laurier → ['8251678']
+  [9596] RENE LEVESQUE ONLINE → ['8251681']
+  [9597] 9597 BOUCHERVILLE → ['8251678']
+  [9777] Maxi Bécancour → no new flyers
+  [9778] 1100-800 rue Ottawa (Robert Bourassa) → ['8251678']
+
+  202 new publication entries across 208 stores
+  11 unique new publication(s) to download
+  Appended 202 rows to data/maxi/store_flyers.parquet
+New publication entries added to store_flyers.parquet: 202
+Unique new publications to download: 11
+
+Phase 2: fetching products for each new publication…
+
+  [8251676] Weekly Flyer -Hybris  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    208 products
+  [8251689] Weekly Flyer -Hybris  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    295 products
+  [8251678] Weekly Flyer -Hybris  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    273 products
+  [8251681] Weekly Flyer -Hybris  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    290 products
+  [8251690] Weekly Flyer -Hybris  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    312 products
+  [8251685] Weekly Flyer -Hybris  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    317 products
+  [8251687] Weekly Flyer -Hybris  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    361 products
+  [8251686] Weekly Flyer -Hybris  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    334 products
+  [8251688] Weekly Flyer -Hybris  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    344 products
+  [8251682] Weekly Flyer -Hybris  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    300 products
+  [8251684] Weekly Flyer -Hybris  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    274 products
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 11
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-04 08:32:57 UTC
+Elapsed      : 0m 43s
+
+
+Done.  Verbose log → logs/maxi/2026-12-04_verbose.log
+       Summary log → logs/maxi/2026-12-04_summary.log
+

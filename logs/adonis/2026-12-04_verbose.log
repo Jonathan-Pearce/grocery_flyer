@@ -1,0 +1,54 @@
+=== Adonis Flyer Fetch — 2026-12-04 ===
+Run started : 2026-12-04 08:41:50 UTC
+
+Loaded 16 stores from data/adonis/stores.parquet
+
+Stores loaded: 16
+Loaded store_flyers.parquet (576 flyer entries)
+
+Phase 1: fetching flyer listings per store…
+
+  [21937] Sauvé → ['84257q', '84257T']
+  [21938] Laval → ['84257q', '84257T']
+  [21940] Place-vertu → ['84257q', '84257T']
+  [21941] Brossard → ['84257q', '84257T']
+  [21942] Centre-Ville → ['84257q', '84257T']
+  [21943] Anjou → ['84257q', '84257T']
+  [21944] Laval-Est → ['84257q', '84257T']
+  [21945] Griffintown → ['84257q', '84257T']
+  [21947] Gatineau → ['84257q', '84257T']
+  [21948] Ville de Québec → ['84257q', '84257T']
+  [21950] DDO → ['84257q', '84257T']
+  [101200] Mississauga → ['84257o', '84257T']
+  [101201] Scarborough → ['84257o', '84257T']
+  [101202] Dundas → ['84257o', '84257T']
+  [101203] Ottawa → ['84257o', '84257T']
+  [101204] London → ['84257o', '84257T']
+
+  32 new flyer entries across 16 stores
+  3 unique new job(s) to download
+  Appended 32 rows to data/adonis/store_flyers.parquet
+New flyer entries added to store_flyers.parquet : 32
+Unique new jobs to download                     : 3
+
+Phase 2: fetching products for each new job…
+
+  [84257q] store 21937  (https://metrodigital-apim.azure-api.net/api/Pages/84257q/21937/fr/search)
+    370 products
+  [84257T] store 21937  (https://metrodigital-apim.azure-api.net/api/Pages/84257T/21937/fr/search)
+    [!] no products returned — skipping
+  [84257o] store 101200  (https://metrodigital-apim.azure-api.net/api/Pages/84257o/101200/fr/search)
+    306 products
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 2
+  Skipped    : 0  (file already existed)
+  Errors     : 1
+
+Run completed: 2026-12-04 08:41:57 UTC
+Elapsed      : 0m 6s
+
+
+Done.  Verbose log → logs/adonis/2026-12-04_verbose.log
+       Summary log → logs/adonis/2026-12-04_summary.log
+

@@ -1,0 +1,230 @@
+=== Real Canadian Superstore Flyer Fetch — 2026-12-04 ===
+Run started : 2026-12-04 08:31:39 UTC
+
+Loaded 124 stores from data/real_canadian_superstore/stores.parquet
+
+Stores loaded: 124
+Loaded store_flyers.parquet (5105 publication entries)
+
+Phase 1: fetching publications per store…
+
+  [1] Vancouver-Marine → no new flyers
+  [24] Testing Store → no new flyers
+  [512] Wasaga Beach Superstore → ['8251602']
+  [551] St Thomas Superstore → ['8251602']
+  [562] Chatham Superstore → ['8251602']
+  [566] Leamington Superstore → ['8251602']
+  [567] Walker Road Superstore → ['8251602']
+  [569] Midland Superstore → ['8251602']
+  [577] St. Catherine's Superstore → ['8251602']
+  [1009] Westboro Superstore → ['8251608']
+  [1012] Ajax Superstore → ['8251605']
+  [1017] Brockville Superstore → ['8251606']
+  [1018] NEWMARKET → ['8251611']
+  [1024] OAKVILLE → ['8251605']
+  [1030] AURORA → ['8251611']
+  [1033] TORONTO → ['8251612']
+  [1043] Oshawa Superstore → ['8251604']
+  [1058] Whitby Superstore → ['8251604']
+  [1071] South Orleans Superstore → ['8251603']
+  [1077] TORONTO → ['8251605']
+  [1080] MISSISSAUGA → ['8251605']
+  [1091] Oxford & Gammage Superstore → ['8251602']
+  [1502] EDMONTON → ['8251730']
+  [1503] RCSS Click & Collect → ['8251733']
+  [1504] RCSS Click & Collect → ['8251734']
+  [1505] WINNIPEG → ['8251752']
+  [1506] WINNIPEG → ['8251734']
+  [1508] WINNIPEG → ['8251733']
+  [1509] WINNIPEG → ['8251753']
+  [1510] WINKLER → ['8251733']
+  [1511] WINNIPEG → ['8251753']
+  [1512] WINNIPEG → ['8251734']
+  [1514] WINNIPEG → ['8251734']
+  [1515] BRANDON → ['8251733']
+  [1516] WINNIPEG → ['8251747']
+  [1517] VANCOUVER → ['8251755']
+  [1518] BURNABY → ['8251749']
+  [1519] COQUITLAM → ['8251741']
+  [1520] VANCOUVER → ['8251750']
+  [1521] NORTH SURREY/NORTH DELTA → ['8251749']
+  [1522] KAMLOOPS → ['8251729']
+  [1523] CHILLIWACK → ['8251739']
+  [1524] CAMPBELL RIVER → ['8251735']
+  [1525] NANAIMO → ['8251736']
+  [1526] COQUITLAM → ['8251730']
+  [1527] VICTORIA → ['8251737']
+  [1528] RCSS Click & Collect → ['8251735']
+  [1530] RCSS Click & Collect → ['8251729']
+  [1531] RCSS Click & Collect → ['8251738']
+  [1532] RCSS Click & Collect → ['8251729']
+  [1533] Regina-Albert → ['8251733']
+  [1535] SASKATOON → ['8251744']
+  [1536] SASKATOON → ['8251742']
+  [1537] Edmonton Heritage Superstore → ['8251748']
+  [1538] EDMONTON → ['8251732']
+  [1539] CALGARY → ['8251730']
+  [1540] RCSS Click & Collect → ['8251729']
+  [1541] RCSS Click & Collect → ['8251730']
+  [1542] RCSS Click & Collect → ['8251749']
+  [1543] RCSS Click & Collect → ['8251749']
+  [1544] RCSS Click & Collect → ['8251730']
+  [1545] CALGARY → ['8251730']
+  [1546] CALGARY → ['8251732']
+  [1547] RCSS Click & Collect → ['8251729']
+  [1548] FORT MCMURRAY → ['8251731']
+  [1549] EDMONTON → ['8251731']
+  [1550] RCSS Click & Collect → ['8251729']
+  [1551] White Rock → ['8251738']
+  [1552] RCSS Click & Collect → ['8251739']
+  [1553] RCSS Click & Collect → ['8251730']
+  [1554] RCSS Click & Collect → ['8251749']
+  [1555] RCSS Click & Collect → ['8251729']
+  [1556] RCSS Click & Collect → ['8251749']
+  [1557] RICHMOND → ['8251749']
+  [1558] RCSS Click & Collect → ['8251732']
+  [1559] RCSS Click & Collect → ['8251740']
+  [1560] RCSS Click & Collect → ['8251729']
+  [1561] LANGLEY → ['8251740']
+  [1562] PRINCE GEORGE → ['8251729']
+  [1563] RCSS Click & Collect → ['8251735']
+  [1564] KELOWNA → ['8251739']
+  [1565] RCSS Click & Collect → ['8251730']
+  [1566] EDMONTON → ['8251731']
+  [1567] RCSS Click & Collect → ['8251729']
+  [1568] RCSS Click & Collect → ['8251729']
+  [1569] EDMONTON → ['8251749']
+  [1570] EDMONTON → ['8251732']
+  [1571] RCSS Click & Collect → ['8251729']
+  [1572] EDMONTON → ['8251729']
+  [1573] EDMONTON → ['8251751']
+  [1574] CALGARY → ['8251745']
+  [1575] CALGARY → ['8251754']
+  [1576] CALGARY → ['8251749']
+  [1577] CALGARY → ['8251730']
+  [1578] CALGARY → ['8251750']
+  [1579] RCSS Click & Collect → ['8251730']
+  [1581] RCSS Click & Collect → ['8251733']
+  [1582] RCSS Click & Collect → ['8251743']
+  [1583] RCSS Click & Collect → ['8251743']
+  [1584] RCSS Click & Collect → ['8251744']
+  [1585] RCSS Click & Collect → ['8251742']
+  [1586] RCSS Seaton Way → ['8251729']
+  [1590] Calgary East Village → ['8251729']
+  [2555] Edmonton Superstore → ['8251749']
+  [2800] TORONTO → ['8251608']
+  [2801] BRAMPTON → no new flyers
+  [2803] Sudbury Superstore → ['8251602']
+  [2806] Grimsby Superstore → ['8251602']
+  [2809] TORONTO → ['8251605']
+  [2810] MILTON → ['8251609']
+  [2811] Georgetown Superstore → ['8251607']
+  [2812] Oakridge Mall Superstore → ['8251604']
+  [2813] South Kanata Superstore → ['8251605']
+  [2818] Simcoe Superstore → ['8251602']
+  [2822] Highland Hills Superstore → ['8251605']
+  [2823] Strathroy Superstore → ['8251602']
+  [2826] Sarnia Superstore → ['8251607']
+  [2827] Dougall Superstore → ['8251610']
+  [2831] Peterborough Superstore → ['8251607']
+  [2841] Mavis Superstore → ['8251609']
+  [2842] Oshawa Gibb Superstore → ['8251607']
+  [3730] Calgary → ['8251730']
+  [4401] Weston Rd. Learning Centre Superstore → no new flyers
+  [6885] MFC Dundas & Bloor → ['8251602']
+
+  120 new publication entries across 124 stores
+  37 unique new publication(s) to download
+  Appended 120 rows to data/real_canadian_superstore/store_flyers.parquet
+New publication entries added to store_flyers.parquet: 120
+Unique new publications to download: 37
+
+Phase 2: fetching products for each new publication…
+
+  [8251602] Weekly Flyer  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    575 products
+  [8251608] Weekly Flyer  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    581 products
+  [8251605] Weekly Flyer  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    590 products
+  [8251606] Weekly Flyer  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    591 products
+  [8251611] Weekly Flyer  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    591 products
+  [8251612] Weekly Flyer  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    601 products
+  [8251604] Weekly Flyer  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    590 products
+  [8251603] Weekly Flyer  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    575 products
+  [8251730] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    575 products
+  [8251733] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    569 products
+  [8251734] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    575 products
+  [8251752] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    569 products
+  [8251753] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    590 products
+  [8251747] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    595 products
+  [8251755] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    616 products
+  [8251749] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    584 products
+  [8251741] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    593 products
+  [8251750] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    590 products
+  [8251729] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    569 products
+  [8251739] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    584 products
+  [8251735] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    578 products
+  [8251736] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    584 products
+  [8251737] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    587 products
+  [8251738] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    578 products
+  [8251744] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    606 products
+  [8251742] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    585 products
+  [8251748] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    569 products
+  [8251732] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    590 products
+  [8251731] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    584 products
+  [8251740] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    599 products
+  [8251751] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    575 products
+  [8251745] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    601 products
+  [8251754] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    599 products
+  [8251743] Weekly Flyer  (2026-12-03T03:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    591 products
+  [8251609] Weekly Flyer  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    596 products
+  [8251607] Weekly Flyer  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    581 products
+  [8251610] Weekly Flyer  (2026-12-03T00:00:00-05:00 → 2026-12-09T23:59:59-05:00)
+    597 products
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 37
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-04 08:32:13 UTC
+Elapsed      : 0m 34s
+
+
+Done.  Verbose log → logs/real_canadian_superstore/2026-12-04_verbose.log
+       Summary log → logs/real_canadian_superstore/2026-12-04_summary.log
+

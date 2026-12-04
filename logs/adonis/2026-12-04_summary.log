@@ -1,0 +1,15 @@
+=== Adonis Flyer Fetch — 2026-12-04 ===
+Run started : 2026-12-04 08:41:50 UTC
+
+Stores loaded: 16
+New flyer entries added to store_flyers.parquet : 32
+Unique new jobs to download                     : 3
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 2
+  Skipped    : 0  (file already existed)
+  Errors     : 1
+
+Run completed: 2026-12-04 08:41:57 UTC
+Elapsed      : 0m 6s
+
