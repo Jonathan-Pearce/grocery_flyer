@@ -1,0 +1,15 @@
+=== Metro Ontario Flyer Fetch — 2026-12-11 ===
+Run started : 2026-12-11 06:47:18 UTC
+
+Stores loaded: 133
+New flyer entries added to store_flyers.parquet : 260
+Unique new jobs to download                     : 2
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 2
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-11 06:47:43 UTC
+Elapsed      : 0m 25s
+

@@ -1,0 +1,81 @@
+=== Longos Flyer Fetch — 2026-12-11 ===
+Run started : 2026-12-11 06:46:19 UTC
+
+Loaded 43 stores from data/longos/stores.parquet
+
+Stores loaded: 43
+Loaded store_flyers.parquet (1122 publication entries)
+
+Phase 1: fetching publications per store…
+
+  [2] Oakville → ['8258318']
+  [3] Fairview → ['8258318']
+  [4] Markham → ['8258318']
+  [5] Bayview → ['8258318']
+  [6] Weston → ['8258318']
+  [7] Brampton → ['8258318']
+  [8] Glen Erin → ['8258318']
+  [9] Walkers (N. Burlington) → ['8258318']
+  [10] York Mills → ['8258318']
+  [11] Rutherford → ['8258318']
+  [12] Maple → ['8258318']
+  [13] Winston Churchill → ['8258318']
+  [14] Ponytrail → ['8258318']
+  [15] Brookfield → no new flyers
+  [16] Burloak → ['8258332']
+  [17] Boxgrove → ['8258318']
+  [18] Elizabeth → no new flyers
+  [19] Aurora → ['8258318']
+  [20] Bathurst → ['8258318']
+  [21] The Market by Longo's Hudson Bay Centre → no new flyers
+  [22] Richmond Hill → ['8258318']
+  [23] The Market by Longo's First Canadian Place → no new flyers
+  [24] Maple Leaf Square → ['8258318']
+  [25] Milton → ['8258318']
+  [26] Leaside → ['8258318']
+  [27] Southeast Oakville → ['8258318']
+  [28] Applewood Plaza → ['8258318']
+  [29] Imperial Plaza → no new flyers
+  [30] Longo's Mount Pleasant → ['8258318']
+  [31] Ancaster → ['8258318']
+  [32] Longo's Guelph → ['8258318']
+  [33] Ajax → ['8258318']
+  [34] Stouffville → ['8258318']
+  [35] Yonge Sheppard → ['8258318']
+  [36] Green Lane → ['8258318']
+  [37] Liberty Village → ['8258318']
+  [38] Brooklin → ['8258318']
+  [40] Kitchener → ['8258318']
+  [41] Meadowvale → ['8258318']
+  [42] Kleinburg → ['8258318']
+  [43] Longo’s Queensway → ['8258318']
+  [44] Colossus → ['8258318']
+  [50] Garden Foods → ['8258319']
+
+  38 new publication entries across 43 stores
+  3 unique new publication(s) to download
+  Appended 38 rows to data/longos/store_flyers.parquet
+New publication entries added to store_flyers.parquet: 38
+Unique new publications to download: 3
+
+Phase 2: fetching products for each new publication…
+
+  [8258318] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    274 products
+  [8258332] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    276 products
+  [8258319] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    275 products
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 3
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-11 06:46:24 UTC
+Elapsed      : 0m 4s
+
+
+Done.  Verbose log → logs/longos/2026-12-11_verbose.log
+       Summary log → logs/longos/2026-12-11_summary.log
+

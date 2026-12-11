@@ -1,0 +1,15 @@
+=== Sobeys Flyer Fetch — 2026-12-11 ===
+Run started : 2026-12-11 06:44:19 UTC
+
+Stores loaded: 267
+New publication entries added to store_flyers.parquet: 222
+Unique new publications to download: 19
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 19
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-11 06:44:48 UTC
+Elapsed      : 0m 29s
+
