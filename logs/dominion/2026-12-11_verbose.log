@@ -1,0 +1,49 @@
+=== Dominion Flyer Fetch — 2026-12-11 ===
+Run started : 2026-12-11 06:43:49 UTC
+
+Loaded 11 stores from data/dominion/stores.parquet
+
+Stores loaded: 11
+Loaded store_flyers.parquet (374 publication entries)
+
+Phase 1: fetching publications per store…
+
+  [906] Bay Roberts Dominion → ['8259890']
+  [913] Carbonear Dominion → ['8259890']
+  [922] Pearlgate Dominion → ['8259892']
+  [923] Longpond Dominion → ['8259890']
+  [924] Cabot Square Dominion → ['8259891']
+  [925] Stephenville Dominion → ['8259890']
+  [926] Corner Brook Dominion → ['8259890']
+  [927] Gander Dominion → ['8259890']
+  [928] Grand Falls Dominion → ['8259890']
+  [934] Memorial Stadium Dominion → no new flyers
+  [935] Blackmarsh Road Dominion → ['8259892']
+
+  10 new publication entries across 11 stores
+  3 unique new publication(s) to download
+  Appended 10 rows to data/dominion/store_flyers.parquet
+New publication entries added to store_flyers.parquet: 10
+Unique new publications to download: 3
+
+Phase 2: fetching products for each new publication…
+
+  [8259890] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    440 products
+  [8259892] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    471 products
+  [8259891] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    471 products
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 3
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-11 06:43:50 UTC
+Elapsed      : 0m 1s
+
+
+Done.  Verbose log → logs/dominion/2026-12-11_verbose.log
+       Summary log → logs/dominion/2026-12-11_summary.log
+

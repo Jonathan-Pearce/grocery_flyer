@@ -1,0 +1,79 @@
+=== Fortinos Flyer Fetch — 2026-12-11 ===
+Run started : 2026-12-11 06:43:36 UTC
+
+Loaded 25 stores from data/fortinos/stores.parquet
+
+Stores loaded: 25
+Loaded store_flyers.parquet (698 publication entries)
+
+Phase 1: fetching publications per store…
+
+  [31] Test Store → no new flyers
+  [39] Fortinos Mountainash → no new flyers
+  [46] Fortinos Hwy 20 & 53 → ['8260181']
+  [55] Fortinos Langstaff → ['8260189']
+  [65] Fortinos Upper James 2004 → ['8260181']
+  [67] Fortinos Main Street → ['8260185']
+  [78] Fortinos Plains Road → ['8260180']
+  [86] Fortinos Ancaster → ['8260181']
+  [96] Fortinos Highway #7 & Ansley → ['8260189']
+  [199] Fortinos Neyagawa → ['8260180']
+  [300] Fortinos Eastgate → ['8260184']
+  [526] Fortinos Upper Middle → ['8260180']
+  [1434] Fortinos Waterdown → ['8260180']
+  [1436] Fortinos Lawrence & Allen → ['8260191']
+  [1495] Fortinos Appleby → ['8260180']
+  [2265] Fortinos Dundurn → ['8260183']
+  [2268] Fortinos New Street → ['8260180']
+  [4014] Fortinos Mall Road → ['8260182']
+  [5547] Fortinos Major Mackenzie → ['8260189']
+  [5548] Bovaird & HWY 10 → ['8260187']
+  [7136] Fortinos (South Oakville) Ltd → ['8260180']
+  [7346] Fortinos Fiesta Mall → ['8260181']
+  [7513] BOLTON → ['8260189']
+  [7529] Fortinos Highway 7 & Brisdale → ['8260186']
+  [7920] Fortinos Queens Plate → ['8260190']
+
+  23 new publication entries across 25 stores
+  11 unique new publication(s) to download
+  Appended 23 rows to data/fortinos/store_flyers.parquet
+New publication entries added to store_flyers.parquet: 23
+Unique new publications to download: 11
+
+Phase 2: fetching products for each new publication…
+
+  [8260181] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    440 products
+  [8260189] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    441 products
+  [8260185] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    492 products
+  [8260180] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    440 products
+  [8260184] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    484 products
+  [8260191] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    493 products
+  [8260183] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    460 products
+  [8260182] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    464 products
+  [8260187] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    486 products
+  [8260186] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    462 products
+  [8260190] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    461 products
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 11
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-11 06:43:40 UTC
+Elapsed      : 0m 4s
+
+
+Done.  Verbose log → logs/fortinos/2026-12-11_verbose.log
+       Summary log → logs/fortinos/2026-12-11_summary.log
+

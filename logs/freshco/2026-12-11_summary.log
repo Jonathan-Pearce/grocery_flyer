@@ -1,0 +1,15 @@
+=== Freshco Flyer Fetch — 2026-12-11 ===
+Run started : 2026-12-11 06:45:36 UTC
+
+Stores loaded: 164
+New publication entries added to store_flyers.parquet: 128
+Unique new publications to download: 3
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 3
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-11 06:45:53 UTC
+Elapsed      : 0m 16s
+

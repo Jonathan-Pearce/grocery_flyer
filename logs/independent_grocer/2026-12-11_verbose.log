@@ -1,0 +1,289 @@
+=== Independent Grocer Flyer Fetch — 2026-12-11 ===
+Run started : 2026-12-11 06:43:50 UTC
+
+Loaded 209 stores from data/independent_grocer/stores.parquet
+
+Stores loaded: 209
+Loaded store_flyers.parquet (5370 publication entries)
+
+Phase 1: fetching publications per store…
+
+  [405] Browns' YIG Stittsville → ['8260288']
+  [408] Baxtrom's YIG Cornwall → ['8260280']
+  [421] Barnabe's YIG Perth → ['8260281']
+  [450] Wilson's YIG Ottawa → no new flyers
+  [467] Dessureault YIG Gloucester → no new flyers
+  [476] Grants YIG Hanover → ['8260281']
+  [600] Hantsport Cook's → no new flyers
+  [620] McAdam YIG → no new flyers
+  [634] Carl's YIG Wolfville → ['8260195']
+  [636] Mike's YIG Kensington → ['8260195']
+  [648] Plaster Rock Save Easy → ['8260195']
+  [649] Robert's YIG Chipman → no new flyers
+  [651] Gilles YIG Saint-Antoine → ['8260195']
+  [658] Scott's YIG → ['8260195']
+  [663] St. Andrew's Save Easy → ['8260195']
+  [673] Mahone Bay YIG → no new flyers
+  [685] Francis' YIG Lunenburg → ['8260195']
+  [806] Jonssons' YIG Kemptville → ['8260281']
+  [810] Davis' YIG Port Hope → ['8260281']
+  [816] Robinsons YIG Huntsville → no new flyers
+  [817] Todd's YIG Haliburton → ['8260281']
+  [827] Embrun YIG → ['8260287']
+  [835] Vos' YIG Port Perry → ['8260281']
+  [839] Fisher's YIG Beaverton → ['8260284']
+  [866] King's YIG Richmond → ['8260279']
+  [878] Morello's YIG Peterborough → ['8260281']
+  [881] Bissonnette's YIG Ottawa → no new flyers
+  [895] Hansen's YIG Exeter → no new flyers
+  [896] Dumas' YIG Sudbury → no new flyers
+  [1402] Nick's YIG → ['8260195']
+  [1406] Macphee's Market Save Easy → ['8260195']
+  [1410] Gambo → no new flyers
+  [1414] Millerâ€™s YIG Annapolis → ['8260195']
+  [1417] Darrell's YIG Twillingate → no new flyers
+  [1419] Grand Manan YIG → no new flyers
+  [1423] Mifflin's YIG → ['8260197']
+  [1618] Robinson's YIG Manotick → ['8260280']
+  [1619] Riley's YIG Ottawa → ['8260282']
+  [1622] Gerald's YIG Middleton → ['8260195']
+  [1623] Doug's YIG Berwick → no new flyers
+  [1624] Tanners YIG Espanola → ['8260281']
+  [1627] Laurin YIG Hawkesbury → ['8260288']
+  [1634] Scott's YIG Perth Andover-NB → no new flyers
+  [1636] Don's YIG Cornwall → ['8260195']
+  [1652] Sage Hill → no new flyers
+  [1659] Yig Fort Mcmurray → ['8260261']
+  [1683] Geraghty's YIG Dalhousie → ['8260195']
+  [1684] Balmoral Save Easy → no new flyers
+  [1685] Trevor's YIG Doaktown → ['8260195']
+  [1688] Eldho's YIG → ['8260269']
+  [1697] Kerr Street YIG → ['8260261']
+  [1734] Yig Creston → ['8260269']
+  [1789] Squamish YIG → ['8260265']
+  [1790] Yig Richmond City Market → no new flyers
+  [1792] YIG Vancouver Davie → ['8260256']
+  [1798] YIG Fort Macleod → ['8260256']
+  [1806] WYKE'S YIG → ['8260271']
+  [1813] YIG Drayton Valley → ['8260261']
+  [1816] YIG Kelowna → no new flyers
+  [1822] City Market Sage Hill → no new flyers
+  [1824] Dennis' Yig Saskatoon → no new flyers
+  [1829] Your Independent Grocer Melfort → no new flyers
+  [1830] Cindy's Yig Melfort → ['8260261']
+  [1832] Nielsen's Yig Surrey → ['8260261']
+  [1833] High Level YIG → no new flyers
+  [1840] Coubroughs YIG Edson → no new flyers
+  [1860] Parisotto's YIG Abbotsford → no new flyers
+  [1870] Sinnott's YIG Red Deer → ['8260261']
+  [1872] Loblaws City Market → no new flyers
+  [1874] Golding's YIG Saskatoon → no new flyers
+  [1875] Coquitlam YIG → no new flyers
+  [1877] Hakam's YIG Langley → ['8260256']
+  [1887] Sewak's YIG → ['8260261']
+  [1889] Yig High Level → ['8260256']
+  [1891] Tipton's YIG Athabasca → ['8260256']
+  [1892] Lac La Biche YIG → ['8260256']
+  [1893] Devon YIG → ['8260261']
+  [1948] Dewe's YIG Belleville → ['8260281']
+  [2140] McNeil's → ['8260292']
+  [2162] Rowland's YIG Port Elgin → ['8260288']
+  [2601] Wilkinson's YIG Delhi → ['8260293']
+  [2639] Parker's YIG North Bay → ['8260281']
+  [2648] Laura's YIG Kanata → no new flyers
+  [2655] Heidi's YIG Petrolia → ['8260281']
+  [2656] McDonough's YIG → no new flyers
+  [2670] Bissonnette's YIG Ottawa → no new flyers
+  [2671] Dumas' YIG Sudbury → ['8260280']
+  [2682] Tremblett's YIG Ingersoll → ['8260287']
+  [2683] Rome's YIG Sault Ste Marie → ['8260288']
+  [2690] Petawawa YIG → no new flyers
+  [2691] Massine's YIG Ottawa → ['8260280']
+  [2692] Hyska's Petawawa → ['8260282']
+  [2719] Robinson's YIG Huntsville → ['8260290']
+  [2722] BRAUD'S EDSON YIG → ['8260261']
+  [3229] Doug & Karla's YIG Lewisporte → ['8260197']
+  [3718] Maurice's valu-mart → no new flyers
+  [3719] Kaufman's → ['8260293']
+  [3721] JOHN'S → ['8260293']
+  [3722] Miller’s → ['8260292']
+  [3723] Bobcaygeon → ['8260292']
+  [3726] John's → ['8260293']
+  [3803] Belfiore's YIG Kitchener → ['8260292']
+  [3804] Marc’s → ['8260292']
+  [3806] Lakeshore → ['8260292']
+  [3815] Van Wart's → ['8260293']
+  [3818] Ken's → ['8260292']
+  [4020] Tuft’s YIG → ['8260294']
+  [4027] Peter's → ['8260293']
+  [4033] Bruno's YIG Don Mills → ['8260293']
+  [4034] Trevor's YIG Yellowknife → ['8260274']
+  [4035] Mortada's YIG → ['8260261']
+  [4428] Laura's YIG → no new flyers
+  [4429] CITY MARKET YIG EDMONTON → no new flyers
+  [4430] Smylie's YIG Trenton → ['8260280']
+  [4533] Fogal’s YIG Wingham → ['8260292']
+  [5128] YIG Ontario → ['8260293']
+  [5129] Yulli's YIG Ontario Barrys Bay → ['8260292']
+  [5130] Jan's YIG Ontario Deep River → ['8260293']
+  [5131] YIG Englehart Ontario → ['8260292']
+  [5132] Unni & Sree's YIG Gore Bay → ['8260293']
+  [5133] Mandy and Raj's YIG Ontario Iroquois Falls → ['8260293']
+  [5193] Godard's YIG Meaford → ['8260293']
+  [5234] Jones' YIG Thessalon → ['8260292']
+  [5235] Hutton's YIG Blind River → ['8260292']
+  [5252] Walker's YIG Salisbury → ['8260195']
+  [5313] MicheAl's YIG Saskatoon → ['8260261']
+  [5379] O'Reilly's YIG Prescott → ['8260283']
+  [5488] Kamloops YIG → ['8260267']
+  [5489] John's YIG Comox → ['8260261']
+  [5490] Melville → ['8260256']
+  [6748] Dave and Lyne’s YIG Rockland → ['8260280']
+  [6749] Christina's YIG Twillingate → ['8260197']
+  [6951] XXX → no new flyers
+  [7142] YIG Nackawic → no new flyers
+  [7144] Engel's YIG Westlock → ['8260261']
+  [7148] Rose's YIG Sackville → ['8260195']
+  [7152] MALVINA'S YIG → ['8260256']
+  [7155] CITY MKT YIG VANCOUVER HOMER → no new flyers
+  [7161] Johnson's YIG Timmins → ['8260281']
+  [7164] Stevens' YIG Bracebridge → no new flyers
+  [7170] Bill's YIG Alberton → ['8260195']
+  [7172] SHIPPAGAN YIG → ['8260195']
+  [7178] Jonsson’s YIG Almonte → ['8260287']
+  [7179] Moncion's YIG Ottawa → ['8260289']
+  [7180] Sam's YIG Tavistock → ['8260292']
+  [7183] Jamie's YIG Hampton → ['8260195']
+  [7184] Hazel’s Your Independent Grocer Hubbards → ['8260195']
+  [7186] Mcdaniel's YIG Nepean → no new flyers
+  [7187] MACNEIL'S YIG SASKATOON HORNER → ['8260256']
+  [7207] Mcdonalds YIG St Mary's → ['8260282']
+  [7230] YIG Leduc → ['8260256']
+  [7309] Yig City Market Edmonton → no new flyers
+  [7316] Sechelt YIG → ['8260261']
+  [7329] Drews' YIG Regina → ['8260256']
+  [7353] Ridgeway → ['8260292']
+  [7355] Ren - Phil's → ['8260293']
+  [7362] Ren - Hendriks' → ['8260293']
+  [7369] Neil's YIG Hanmer → ['8260281']
+  [7377] 7377 McDonough's YIG Nepean → no new flyers
+  [7460] Jason's YIG Kentville → ['8260195']
+  [7461] Avery's Your Independent Grocer → ['8260195']
+  [7470] Petit Rocher YIG → ['8260195']
+  [7491] City Market Arbutus → no new flyers
+  [7492] Niel's YIG Regina → ['8260261']
+  [7494] Park Royal City Market → no new flyers
+  [7511] Allan's YIG Pickering → ['8260281']
+  [7517] Bissonnette's YIG → ['8260293']
+  [7520] Vrab's YIG Sudbury → ['8260285']
+  [7524] Andrews → ['8260292']
+  [7525] Brennan and Samantha’s YIGO → ['8260293']
+  [7533] YIG New Liskeard → no new flyers
+  [7534] LONSDALE CITY MARKET → no new flyers
+  [7535] Beach's YIG → ['8260293']
+  [7537] XXX's YIG Balmoral → ['8260195']
+  [7541] XXX's YIG Alexandria → ['8260281']
+  [7545] XXX YIG GIBBONS → ['8260261']
+  [7546] Stinu's YIG Beresford → ['8260195']
+  [7598] XX → ['8260281']
+  [7906] YIG CARSTAIRS MANDALAY → ['8260261']
+  [7914] Rymersons → ['8260292']
+  [7915] Andress' YIG Smiths Falls → ['8260281']
+  [7916] Mitchell's YIG Carleton Place → ['8260288']
+  [7917] Bob's YIGO → ['8260281']
+  [7923] Lavish's YIG Little Current → no new flyers
+  [7924] Drews → ['8260292']
+  [7925] Palmeri's YIG → no new flyers
+  [7926] 56 Victoria St N → ['8260292']
+  [7927] Todd's Your Independent Grocer Hastings → ['8260293']
+  [7931] McDonald's YIG Mitchell → ['8260292']
+  [7932] Potters YIG Mamora → ['8260292']
+  [7933] Fretz's YIG → ['8260293']
+  [7962] Tremblatt's London Wortley → ['8260293']
+  [7968] Cramer's YIG Dowling Ontario → ['8260292']
+  [7971] 1619 Orleans Blvd → ['8260280']
+  [7973] Moore’s YIG → ['8260293']
+  [7974] Terry's YIG Gravenhurst → ['8260291']
+  [7979] Sirard's Your Independent Grocer → ['8260281']
+  [8025] Liam's YIG Hantsport → ['8260195']
+  [8034] Drolet's YIG Chelmsford → ['8260281']
+  [8189] Jeffery's YIG St George → ['8260195']
+  [9686] Tanya's YIG Chester → ['8260195']
+  [9693] Kathy & Mark's YIG → ['8260281']
+  [9784] Mack's YIG Kapuskasing → ['8260281']
+  [9787] Gayathry & Adhavan's YIG Lively → ['8260281']
+  [9798] Houcine's YIG Yelliowknife → ['8260274']
+  [5312] CARMODY’S YIG Nepean → ['8260281']
+  [7254] Hess YIG Morrisburg → ['8260293']
+  [8640] Davy's → ['8260293']
+  [9811] Sharma's → ['8260281']
+
+  161 new publication entries across 209 stores
+  24 unique new publication(s) to download
+  Appended 161 rows to data/independent_grocer/store_flyers.parquet
+New publication entries added to store_flyers.parquet: 161
+Unique new publications to download: 24
+
+Phase 2: fetching products for each new publication…
+
+  [8260288] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    387 products
+  [8260280] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    362 products
+  [8260281] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    367 products
+  [8260195] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    101 products
+  [8260287] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    367 products
+  [8260284] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    367 products
+  [8260279] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    334 products
+  [8260197] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    102 products
+  [8260282] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    339 products
+  [8260261] Weekly Flyer  (2026-12-10T03:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    359 products
+  [8260269] Weekly Flyer  (2026-12-10T03:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    368 products
+  [8260265] Weekly Flyer  (2026-12-10T03:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    360 products
+  [8260256] Weekly Flyer  (2026-12-10T03:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    331 products
+  [8260271] Weekly Flyer  (2026-12-10T03:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    358 products
+  [8260292] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    138 products
+  [8260293] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    143 products
+  [8260290] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    408 products
+  [8260294] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    164 products
+  [8260274] Weekly Flyer  (2026-12-10T03:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    300 products
+  [8260283] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    376 products
+  [8260267] Weekly Flyer  (2026-12-10T03:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    360 products
+  [8260289] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    396 products
+  [8260285] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    376 products
+  [8260291] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    417 products
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 24
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-11 06:44:15 UTC
+Elapsed      : 0m 24s
+
+
+Done.  Verbose log → logs/independent_grocer/2026-12-11_verbose.log
+       Summary log → logs/independent_grocer/2026-12-11_summary.log
+

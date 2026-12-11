@@ -1,0 +1,122 @@
+=== Loblaws Flyer Fetch — 2026-12-11 ===
+Run started : 2026-12-11 06:41:44 UTC
+
+Loaded 50 stores from data/loblaws/stores.parquet
+
+Stores loaded: 50
+Loaded store_flyers.parquet (1419 publication entries)
+
+Phase 1: fetching publications per store…
+
+  [99] Fake Store For Testing → no new flyers
+  [1000] Loblaws - Queen Street West → ['8260233']
+  [1001] Loblaws - Liverpool Rd. → ['8260327']
+  [1003] Loblaws - Mclaughlin Road → ['8260327']
+  [1004] Loblaws - Leslie Street → ['8260236']
+  [1005] Loblaws - Bayfield Street → no new flyers
+  [1007] Loblaws - Carlton Street → ['8260243']
+  [1010] Loblaws - Yonge Street → no new flyers
+  [1011] Loblaws - Glen Erin Drive → ['8260338']
+  [1014] Loblaws - McArthur Road → ['8260327']
+  [1016] Loblaws - Wonderland Road South → ['8260327']
+  [1019] Loblaws - Bayview Village → ['8260321']
+  [1020] Loblaws - Eglinton Ave. E → ['8260233']
+  [1021] Loblaws - Musgrave Street → ['8260335']
+  [1022] Loblaws - Kent Street West → ['8260323']
+  [1023] Loblaws - Robertson Road → ['8260319']
+  [1027] Loblaws - Richmond Street North → ['8260327']
+  [1028] Loblaws - High Tech Road → ['8260335']
+  [1029] Loblaws - Dupont Street → ['8260253']
+  [1032] Loblaws - Bullock Drive → ['8260327']
+  [1035] Loblaws - Greenbank Road → ['8260327']
+  [1040] Loblaws - Princess Street → ['8260331']
+  [1050] Loblaws - Baseline Road → ['8260327']
+  [1051] Loblaws - Ogilvie Road → ['8260325']
+  [1064] Loblaws - Highway #2 → ['8260314']
+  [1066] Loblaws - The East Mall → ['8260255']
+  [1079] Loblaws - Lower Jarvis Street → ['8260251']
+  [1082] Loblaws - 1460 Merivale Road → ['8260314']
+  [1083] Loblaws - Midland Ave → ['8260338']
+  [1090] Loblaws - Lakeshore Road West → ['8260314']
+  [1092] Loblaws - Redway Road → ['8260251']
+  [1095] Loblaws - Isabella Street → ['8260312']
+  [1099] Loblaws - Dundas Street West → ['8260251']
+  [1114] Loblaws - Earl Grey Drive → ['8260331']
+  [1127] Loblaws - Hurontario Street → ['8260314']
+  [1132] Loblaws - Carling Avenue → ['8260314']
+  [1142] Loblaws City Market- St. Clair Avenue East → ['8260231']
+  [1154] Loblaws - Dundas Street West → no new flyers
+  [1155] Loblaws - Moore Avenue → ['8260236']
+  [1170] Loblaws - Rideau Street → ['8260314']
+  [1174] Loblaws - 270 The Kingsway → ['8260245']
+  [1179] Loblaws - Broadview Ave → no new flyers
+  [1188] Loblaws - Bank Street → ['8260327']
+  [1194] Loblaws - Yonge Street → ['8260236']
+  [1212] Loblaws - St. Clair Ave West → ['8260249']
+  [1424] Loblaws- Lakeshore/Bathurst → ['8260202']
+  [1789] Squamish YIG (W) → no new flyers
+  [1790] Loblaws City Market → no new flyers
+  [1822] Loblaws City Market - Sage Hill → no new flyers
+  [1872] Lonsdale City Market → no new flyers
+
+  41 new publication entries across 50 stores
+  20 unique new publication(s) to download
+  Appended 41 rows to data/loblaws/store_flyers.parquet
+New publication entries added to store_flyers.parquet: 41
+Unique new publications to download: 20
+
+Phase 2: fetching products for each new publication…
+
+  [8260233] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    381 products
+  [8260327] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    388 products
+  [8260236] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    386 products
+  [8260243] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    402 products
+  [8260338] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    418 products
+  [8260321] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    389 products
+  [8260335] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    409 products
+  [8260323] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    377 products
+  [8260319] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    363 products
+  [8260253] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    407 products
+  [8260331] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    397 products
+  [8260325] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    383 products
+  [8260314] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    368 products
+  [8260255] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    415 products
+  [8260251] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    386 products
+  [8260312] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    335 products
+  [8260231] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    353 products
+  [8260245] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    356 products
+  [8260249] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    381 products
+  [8260202] Weekly Flyer  (2026-12-10T00:00:00-05:00 → 2026-12-16T23:59:59-05:00)
+    200 products
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 20
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-11 06:41:53 UTC
+Elapsed      : 0m 9s
+
+
+Done.  Verbose log → logs/loblaws/2026-12-11_verbose.log
+       Summary log → logs/loblaws/2026-12-11_summary.log
+
