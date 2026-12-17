@@ -1,0 +1,309 @@
+=== Foodland Flyer Fetch — 2026-12-17 ===
+Run started : 2026-12-17 18:37:45 UTC
+
+Loaded 241 stores from data/foodland/stores.parquet
+
+Stores loaded: 241
+Loaded store_flyers.parquet (5376 publication entries)
+
+Phase 1: fetching publications per store…
+
+  [1906] Foodland Port Aux Choix → no new flyers
+  [3237] Havelock → ['8283345']
+  [3238] Elmvale → no new flyers
+  [3239] Wiarton → ['8283346']
+  [3245] Walkerton → ['8283345']
+  [3247] Buckhorn → ['8283345']
+  [3248] Millbrook → ['8283345']
+  [3249] Foodland Markdale → no new flyers
+  [3250] Foodland Komoka → ['8283345']
+  [3252] Vodden → no new flyers
+  [3255] Omemee → ['8283345']
+  [3257] Little Britain → no new flyers
+  [3260] Stayner → no new flyers
+  [3263] Wingham → no new flyers
+  [3270] Creemore → no new flyers
+  [3273] Hagersville → ['8283345']
+  [3279] Mount Albert → ['8269357']
+  [3284] Port Carling → ['8283345']
+  [3287] Victoria Harbour → ['8283345']
+  [3290] Picton → ['8283346']
+  [3294] Toronto &#8211; 107 Parkway Forest  Dr → no new flyers
+  [3297] St. Marys Stonetown → no new flyers
+  [3299] Capreol → ['8283345']
+  [3302] Coldwater → ['8283345']
+  [3303] Caledon East → no new flyers
+  [3304] Craighurst → ['8269357']
+  [3307] Cobourg → no new flyers
+  [3309] Lucan → ['8283345']
+  [3320] Callander → ['8283345']
+  [3322] Cookstown → no new flyers
+  [3324] Brights Grove → ['8269357']
+  [3326] Essex → ['8283345']
+  [3328] Elliot Lake → no new flyers
+  [3329] Parkway Forest → no new flyers
+  [3332] Rockwood → no new flyers
+  [3340] Tobermory → ['8283345']
+  [3342] Shelburne → no new flyers
+  [3343] Glencoe → ['8283345']
+  [3344] Ayr → no new flyers
+  [3345] Exeter → ['8283345']
+  [3346] Colborne → no new flyers
+  [3347] Little Brittain → no new flyers
+  [3348] Bobcaygeon → ['8283345']
+  [3349] Madoc → ['8283345']
+  [3354] Niagara on the Lake Foodland → ['8269357']
+  [3356] Amherstview → ['8283346']
+  [3357] Osgoode → no new flyers
+  [3360] Cayuga → ['8283345']
+  [3361] Corunna → ['8283345']
+  [3362] Coboconk → no new flyers
+  [3363] Hanover → no new flyers
+  [3366] Brussels → no new flyers
+  [3367] St. Thomas → no new flyers
+  [3368] Ingersoll → ['8283345']
+  [3369] Watford → ['8283345']
+  [3370] Arthur → no new flyers
+  [3384] Verona → ['8269357']
+  [3386] Palmerston → ['8283345']
+  [3387] Seaforth → ['8283345']
+  [3391] Vankleek Hill → ['8283348']
+  [3392] Thornbury → ['8283345']
+  [3393] Stirling → ['8283345']
+  [3395] Brechin → no new flyers
+  [3396] Ennismore → ['8283345']
+  [3397] Iroquois → no new flyers
+  [3398] Parkhill → ['8283345']
+  [3407] Hanover → no new flyers
+  [3414] Mindemoya → ['8269357']
+  [3415] Wasaga Beach → no new flyers
+  [3418] Iroquois → no new flyers
+  [3420] Foodland Dutton → ['8283345']
+  [3421] Waterford → ['8283345']
+  [3427] Elmira → no new flyers
+  [3428] Southampton → ['8283345']
+  [3431] Hanover → no new flyers
+  [3432] Foodland Mount Forest → ['8283345']
+  [3433] Foodland Stroud → ['8283345']
+  [3435] Osgoode → ['8269360']
+  [3437] Belle River → no new flyers
+  [3441] West Lorne → ['8269357']
+  [3442] Shelburne → ['8283345']
+  [3443] Beeton → ['8269357']
+  [3444] Greely → ['8269357']
+  [3445] Arthur → ['8283345']
+  [3446] Brampton → ['8283345']
+  [3448] Timmins → ['8283347']
+  [3449] Foodland Springdale → ['8268483']
+  [3450] Foodland Schomberg → ['8283345']
+  [3453] Foodland Charlottetown → ['8268482']
+  [3455] Foodland Kentville → ['8268482']
+  [3456] Foodland Chester → ['8268482']
+  [3457] Foodland Stewiacke → no new flyers
+  [3458] Grand Bay → ['8283351']
+  [3461] Foodland Botwood → ['8268483']
+  [3462] Co-Op Lewisporte → ['8268483']
+  [3463] Foodland Sydney Mines → no new flyers
+  [3464] Foodland Westville → ['8268482']
+  [3465] Foodland Weymouth → ['8268482']
+  [3466] Foodland Bloomfield → ['8268484']
+  [3467] Foodland St. Peters → ['8268482']
+  [3663] Stayner → ['8283345']
+  [3665] Creemore → ['8283345']
+  [3667] Mattawa → ['8283345']
+  [3668] Dorchester → ['8283345']
+  [3672] Foodland Port Stanley → ['8283345']
+  [3673] Stonetown → no new flyers
+  [3674] Woodstock → ['8269357']
+  [4040] Sobeys Three Sisters Liquor → no new flyers
+  [4352] Sobeys Edgemont Liquor → no new flyers
+  [4819] Sobeys Liquor Glenridding → no new flyers
+  [6266] Foxboro → ['8269357']
+  [6274] Coldwater → no new flyers
+  [6277] Wellington → ['8283345']
+  [6283] Thorold → ['8283345']
+  [6304] Sydenham &#8211; Trousdales → ['8283345']
+  [6340] Waterford → no new flyers
+  [6341] Wyoming → ['8269357']
+  [6363] Little Current → no new flyers
+  [6364] West Lorne → no new flyers
+  [6393] Iroquois Falls → no new flyers
+  [6396] Midland → ['8283346']
+  [6413] Minden → ['8283345']
+  [6419] Forest → ['8269359']
+  [6421] Ridgetown → ['8283345']
+  [6422] Lakefield → ['8283345']
+  [6424] Toronto &#8211; 1500 Islington Ave → ['8269362']
+  [6425] Toronto &#8211; 2040 Queen St E. → ['8269362']
+  [6429] Eganville → ['8283346']
+  [6436] Shelburne → no new flyers
+  [6445] Stratford → ['8283345']
+  [6447] Haliburton → ['8283345']
+  [6448] Cannington → ['8269357']
+  [6731] Norwood → ['8283345']
+  [6740] Northbrook → ['8283345']
+  [6742] Bayfield → ['8283345']
+  [6756] Toronto &#8211; 623 Danforth Ave → ['8269362']
+  [6764] Hamilton → no new flyers
+  [6766] Smithville → ['8283345']
+  [6767] Tottenham → no new flyers
+  [6780] Mactier → ['8283345']
+  [6781] Frankford → no new flyers
+  [6782] Beeton → no new flyers
+  [6783] Bancroft → ['8283345']
+  [6785] Chippawa → ['8269357']
+  [6791] Harriston → ['8283345']
+  [6817] Penetang → ['8283348']
+  [6819] Sundridge → ['8283346']
+  [6827] Russell → ['8283345']
+  [6828] Winchester → ['8283345']
+  [6834] Owen Sound → ['8283345']
+  [6837] Newcastle → ['8283345']
+  [6838] Port Perry → ['8283345']
+  [6839] Kirkland Lake → ['8283347']
+  [6841] Orillia → ['8283345']
+  [6844] Durham → ['8283345']
+  [6846] Hillsburgh → ['8269357']
+  [6847] Stroud → no new flyers
+  [6856] Clinton → ['8283345']
+  [6863] Garson → ['8283345']
+  [6864] Vineland → no new flyers
+  [7025] Burford → ['8269357']
+  [7084] Norwich → ['8269357']
+  [7086] Bothwell → ['8269357']
+  [7099] Port Rowan → no new flyers
+  [7102] Lambeth → ['8269357']
+  [7119] Tilbury → ['8269357']
+  [7129] Dresden → ['8269357']
+  [7181] Ingleside → ['8269357']
+  [7193] Lions Head → ['8269357']
+  [7254] Dundalk → ['8283345']
+  [7256] Wilberforce → ['8283345']
+  [7284] Peterborough &#8211; 760 Sherbrooke St. W. → ['8283345']
+  [7285] Peterborough &#8211; 142 Hunter St. E. → ['8283345']
+  [9080] Foodland Carters Cove (Farr&#8217;s) → ['8268483']
+  [9083] Foodland Old Perlican → ['8268483']
+  [9085] Foodland Blackville → ['8268482']
+  [9089] Foodland Berwick → ['8268482']
+  [9090] Foodland Torbay → ['8268483']
+  [9099] Foodland Arnolds Cove → ['8268483']
+  [9147] Foodland Burgeo → ['8268483']
+  [9156] Foodland Joe Batts Arm → ['8268483']
+  [9159] Foodland Saulnierville → ['8268484']
+  [9187] Foodland Coldbrook → ['8268482']
+  [9214] Foodland Whitbourne → ['8268483']
+  [9215] Foodland Bonavista → ['8268483']
+  [9221] Foodland Pasadena → ['8268483']
+  [9223] Foodland Harbour Breton → ['8268483']
+  [9226] Foodland Minto -TEMPORARY LOCATION → ['8268482']
+  [9229] Foodland Jeddore → no new flyers
+  [9232] Foodland Eskasoni → ['8268482']
+  [9253] Foodland Carbonear → no new flyers
+  [9256] Foodland Twillingate → ['8268483']
+  [9257] Foodland Middleton → ['8268482']
+  [9258] Foodland Sackville → ['8283351']
+  [9261] Foodland Annapolis Royal . → ['8268482']
+  [9263] Foodland Grand Falls → ['8283352']
+  [9266] Foodland Gander → ['8268483']
+  [9270] Foodland Ferryland → ['8268483']
+  [9272] Foodland Grand Bank → ['8268485']
+  [9274] Foodland Bay Roberts → ['8268483']
+  [9275] Shean Co-operative Ltd. → ['8268335']
+  [9276] La Cooperative de Cheticamp → ['8268336']
+  [9277] La Coop Charles Forest → ['8268336']
+  [9278] Margaree Co-operative Soc. → ['8268336']
+  [9279] Whycocomagh Co-operative Ltd → ['8268335']
+  [9280] Port Hood Co-operative Ltd. → ['8268335']
+  [9281] Neils Harbour Co-operative → ['8268335']
+  [9282] Baie Verte D.C. Co-op Soc. → ['8268334']
+  [9283] Carleton Co-operative Ltd. → ['8268335']
+  [9284] Souris Co-operative Ltd. → ['8268335']
+  [9285] OLeary Farmers Co-op Assn. → ['8268335']
+  [9286] Tignish Co-operative Assn. → ['8268336']
+  [9287] Cross Roads Co-operative Ltd → ['8268335']
+  [9288] Pugwash Co-operative Ltd. → ['8268335']
+  [9289] Canso Co-operative Ltd. → ['8268335']
+  [9290] De La Tour Co-op Society Ltd → ['8268335']
+  [9291] Beaubear Co-operative Ltd. → ['8283364']
+  [9293] Victoria Farmers Co-op → ['8268335']
+  [9294] Wellington Co-operative Assn → ['8268336']
+  [9295] Morell Consumers Co-op → ['8268335']
+  [9299] Foodland Jeddore → no new flyers
+  [9315] Foodland Summerside → no new flyers
+  [9369] Foodland Bible Hill → ['8268482']
+  [9371] Co-Op Stephenville → no new flyers
+  [9372] Greely → no new flyers
+  [9373] Foodland Dalhousie → ['8283352']
+  [9374] Foodland Bay Bulls → ['8268483']
+  [9375] Foodland Quispamsis → ['8283351']
+  [9377] Foodland St. Anthony → ['8268483']
+  [9379] Petitcodiac Foodland → ['8268482']
+  [9381] Foodland Springhill → ['8268482']
+  [9382] Foodland Milford → ['8268482']
+  [9383] Foodland Glace Bay → ['8268482']
+  [9388] Foodland Lunenburg → ['8268482']
+  [9436] Foodland Placentia → no new flyers
+  [9439] Foodland Sheet Harbour → no new flyers
+  [9442] Foodland Port Aux Basques → ['8268483']
+  [9443] Foodland Deer Lake → ['8268483']
+  [9445] Foodland Glovertown → no new flyers
+  [9446] Foodland Tatamagouche → no new flyers
+  [9449] Foodland Rexton → ['8283352']
+
+  178 new publication entries across 241 stores
+  18 unique new publication(s) to download
+  Appended 178 rows to data/foodland/store_flyers.parquet
+New publication entries added to store_flyers.parquet: 178
+Unique new publications to download: 18
+
+Phase 2: fetching products for each new publication…
+
+  [8283345] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    236 products
+  [8283346] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    236 products
+  [8269357] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    221 products
+  [8283348] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    236 products
+  [8269360] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    221 products
+  [8283347] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    236 products
+  [8268483] ATL Weekly  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    221 products
+  [8268482] ATL Weekly  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    221 products
+  [8283351] ATL Weekly  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    233 products
+  [8268484] ATL Weekly  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    221 products
+  [8269359] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    236 products
+  [8269362] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    127 products
+  [8283352] ATL Weekly  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    233 products
+  [8268485] ATL Weekly  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    221 products
+  [8268335] Co-op Advantage - Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    218 products
+  [8268336] Co-op Advantage - Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    218 products
+  [8268334] Co-op Advantage - Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    220 products
+  [8283364] Co-op Advantage - Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    230 products
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 18
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-17 18:38:36 UTC
+Elapsed      : 0m 51s
+
+
+Done.  Verbose log → logs/foodland/2026-12-17_verbose.log
+       Summary log → logs/foodland/2026-12-17_summary.log
+

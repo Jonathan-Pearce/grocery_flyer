@@ -1,0 +1,15 @@
+=== Independent Grocer Flyer Fetch — 2026-12-17 ===
+Run started : 2026-12-17 18:33:56 UTC
+
+Stores loaded: 209
+New publication entries added to store_flyers.parquet: 160
+Unique new publications to download: 25
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 25
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-17 18:34:43 UTC
+Elapsed      : 0m 46s
+

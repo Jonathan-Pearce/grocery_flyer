@@ -1,0 +1,114 @@
+=== Zehrs Flyer Fetch — 2026-12-17 ===
+Run started : 2026-12-17 18:33:16 UTC
+
+Loaded 44 stores from data/zehrs/stores.parquet
+
+Stores loaded: 44
+Loaded store_flyers.parquet (1353 publication entries)
+
+Phase 1: fetching publications per store…
+
+  [26] TEST STORE → no new flyers
+  [500] Zehrs Clairfiled → ['8277629']
+  [505] Zehrs Bradford → ['8277629']
+  [507] Zehrs Essa Road → ['8277644']
+  [509] Zehrs Alliston → ['8277638']
+  [514] Zehrs Duckworth → ['8277638']
+  [515] Zehrs Hiway Centre → ['8277745']
+  [519] Zehrs Caledonia → ['8277638']
+  [520] Zehrs Keswick → ['8277638']
+  [521] Zehrs Malden Road → ['8277721']
+  [522] Zehrs Pen Centre → ['8277646']
+  [523] Zehrs Stanley Park → ['8277747']
+  [524] Zehrs Beechwood → ['8277731']
+  [525] Zehrs Glenridge → ['8277727']
+  [528] Zehrs Conestoga → ['8277743']
+  [529] Zehrs Parkway Mall → ['8277644']
+  [530] Zehrs Pioneer Park → ['8277729']
+  [531] Zehrs Hartsland → ['8277638']
+  [532] Zehrs Goderich → ['8277629']
+  [533] Zehrs Cambridge Cntr → ['8277749']
+  [535] Zehrs Listowel → ['8277638']
+  [536] Zehrs Geneva Street → ['8277640']
+  [537] Zehrs Niagara → ['8277646']
+  [538] Zehrs Eramosa → ['8277638']
+  [539] Zehrs Fergus → ['8277651']
+  [540] Zehrs Fairview → ['8277627']
+  [543] Zehrs King George → ['8277648']
+  [545] Zehrs Hespeler → ['8277731']
+  [550] Zehrs Welland → ['8277724']
+  [552] Zehrs Uxbridge → ['8277651']
+  [554] Zehrs Orangeville → ['8277638']
+  [557] Zehrs Stratford → ['8277644']
+  [558] Zehrs Bolton → no new flyers
+  [559] Zehrs Imperial → ['8277651']
+  [560] Zehrs Laurentian → ['8277749']
+  [563] Zehrs Owen Sound → ['8277648']
+  [565] Zehrs Big Bay Point → ['8277651']
+  [570] Zehrs Tillsonburg → ['8277653']
+  [572] Zehrs Kingsville → ['8277644']
+  [573] Zehrs St Clair Beach → ['8277642']
+  [576] Zehrs South Cambridge → ['8277747']
+  [579] Zehrs Woodstock → ['8277627']
+  [580] Zehrs Orillia → ['8277653']
+  [6583] Zehrs Bayfield → ['8277638']
+
+  42 new publication entries across 44 stores
+  19 unique new publication(s) to download
+  Appended 42 rows to data/zehrs/store_flyers.parquet
+New publication entries added to store_flyers.parquet: 42
+Unique new publications to download: 19
+
+Phase 2: fetching products for each new publication…
+
+  [8277629] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    301 products
+  [8277644] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    316 products
+  [8277638] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    316 products
+  [8277745] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    316 products
+  [8277721] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    337 products
+  [8277646] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    316 products
+  [8277747] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    317 products
+  [8277731] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    316 products
+  [8277727] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    296 products
+  [8277743] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    316 products
+  [8277729] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    301 products
+  [8277749] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    337 products
+  [8277640] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    316 products
+  [8277651] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    337 products
+  [8277627] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    296 products
+  [8277648] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    317 products
+  [8277724] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    317 products
+  [8277653] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    322 products
+  [8277642] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    296 products
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 19
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-17 18:33:29 UTC
+Elapsed      : 0m 12s
+
+
+Done.  Verbose log → logs/zehrs/2026-12-17_verbose.log
+       Summary log → logs/zehrs/2026-12-17_summary.log
+
