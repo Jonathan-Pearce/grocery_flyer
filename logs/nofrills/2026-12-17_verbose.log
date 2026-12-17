@@ -1,0 +1,561 @@
+=== No Frills Flyer Fetch — 2026-12-17 ===
+Run started : 2026-12-17 18:30:12 UTC
+
+Loaded 381 stores from data/nofrills/stores.parquet
+
+Stores loaded: 381
+Loaded store_flyers.parquet (10229 publication entries)
+
+Phase 1: fetching publications per store…
+
+  [51] Test Store → no new flyers
+  [262] Agostino/Nancy nofrills - Bloor E. → no new flyers
+  [266] Masse's nofrills- London → ['8278020']
+  [291] David's nofrills - Division St. → ['8278027']
+  [293] Grant's nofrills - Kingston → no new flyers
+  [703] Jeff & Tanis' nofrills → ['8278027']
+  [704] Jason's NF Severn → ['8278027']
+  [705] Carlo's nofrills → no new flyers
+  [718] Rocky's nofrills #718 → ['8278025']
+  [723] Tony's  nofrills - Upper James Av → ['8277993']
+  [753] Jim's nofrills #753 → ['8278002']
+  [758] Marc's nofrills - Rathburn Rd → ['8278001']
+  [763] Mike's nofrills - Port Dover → no new flyers
+  [793] Domenic's nofrills - Harvard Rd → ['8278019']
+  [1302] Gary's nofrills- Baseline Rd East → ['8278025']
+  [1306] Jeff/Rose/Herb's nofrills Lakeshore → no new flyers
+  [1312] Daniel's nofrills Principale St → ['8278037']
+  [1323] 1323 @Hanna → ['8278038']
+  [1326] Jesse/Kelly nofrills - Thompson Rd → ['8278005']
+  [1335] Ryan's nofrills, Aylmer → ['8278022']
+  [1341] Mackay's nofrills - New Hamburg → ['8278022']
+  [1346] Rod & Joe's nofrills - Kingston Rd. → ['8278036']
+  [1356] Daniel's nofrills - Eglinton Av W → ['8278009']
+  [1371] Mario & Selina's nofrills-Royal York → no new flyers
+  [1386] Jim & Lee-Anne's nofrills C Line → ['8278022']
+  [1394] Baldree's nofrills - King Street E → ['8278027']
+  [1399] Nick's nofrills Sheppard Ave. → ['8278006']
+  [1448] Cardston - Cardston, AB → ['8278285']
+  [1468] No Frills - Marcel & Narisha's → ['8278038']
+  [1469] Correy/Rita's nofrills - Tillsonburg → ['8278040']
+  [2702] Colbourne's nofrills - Sydney → no new flyers
+  [2706] Sam's nofrills - Bridgewater → ['8278095']
+  [2707] No Frills → no new flyers
+  [2712] Gouthro's nofrills - Wyse Road → no new flyers
+  [2713] No Frills → ['8278097']
+  [3041] Chris' nofrills - Fort Sk. → ['8278283']
+  [3049] No Frills John's - Newmarket → ['8278001']
+  [3112] Dykeman's nofrills - Kincardine → no new flyers
+  [3117] Darryll & Tracy’s nofrills - Highbury Ave., London → ['8278025']
+  [3125] Alan's nofrills - Timmins → no new flyers
+  [3131] Derek's nofrills Vaughan → ['8278009']
+  [3132] Francois’ No Frills → no new flyers
+  [3133] Ron's nofrills Main St. → ['8278037']
+  [3134] Jim's nofrills #261 → no new flyers
+  [3135] Walkers's  nofrills - Brantford → ['8278026']
+  [3138] Eric's nofrills - Lincoln St. → ['8278006']
+  [3139] Leo's nofrills - Markham → no new flyers
+  [3140] Vince's nofrills - York Gate Blvd → ['8278006']
+  [3142] Dieter/Darcy's nofrills - George St → ['8278028']
+  [3143] Rob's nofrills - Guelph Line → ['8278002']
+  [3145] Greg's nofrills → ['8278030']
+  [3150] Oleg's nofrills - Oakville → ['8277988']
+  [3151] Conroy's nofrills → ['8277997']
+  [3152] 3152 → no new flyers
+  [3153] Matt's No Frills → ['8278279']
+  [3155] Kevin's NF Calgary → ['8278272']
+  [3156] Rob's nofrills - Toronto → no new flyers
+  [3240] Terry's nofrills - Surrey → ['8278283']
+  [3348] Ashley's nofrills → no new flyers
+  [3349] Scott & Laurie's No Frills → ['8278272']
+  [3350] Dylan's nofrills - Halifax → ['8282057']
+  [3351] Kyle's nofrills - Exmouth St → ['8278025']
+  [3352] Paul's Nofrills - Ponoka → ['8278281']
+  [3353] Dennis' nofrills → no new flyers
+  [3354] Arkee's NOFRILLS Vancouver → no new flyers
+  [3355] No Frills → ['8278099']
+  [3402] Dave's nofrills - Dawson Creek → ['8278283']
+  [3403] Joti's nofrills - Vancouver → ['8278283']
+  [3408] Blair's nofrills - Calgary → ['8278283']
+  [3410] Dean's nofrills - Vancouver → ['8278273']
+  [3413] Clifton's nofrills - Estevan, SK → ['8278283']
+  [3414] Steve's nofrills - Castlegar → ['8278285']
+  [3417] Tyler's nofrills - Port Alberni → ['8278285']
+  [3419] Deepu's nofrills - Surrey → ['8278281']
+  [3422] Matt & Ashley's nofrills - Edmonton → ['8278283']
+  [3430] Amanda's nofrills - Fort St. John → ['8278283']
+  [3433] Sewak's nofrills - Port Coquitlam → ['8278283']
+  [3437] Jason's nofrills - Jericho Mall → ['8278288']
+  [3438] Kyle's nofrills - Kitimat → ['8278272']
+  [3439] Glenn’s nofrills - Surrey → ['8278283']
+  [3441] Coverdale’s No Frills → ['8278283']
+  [3442] Hellard's nofrills - Main St. Winnipeg → ['8278283']
+  [3445] Terashita's nofrills - Brooks   Opened Feb. 28, 2016 → no new flyers
+  [3448] Troy's nofrills - Lethbridge → ['8278283']
+  [3449] Ken's No Frills → ['8278285']
+  [3450] Shawn's nofrills - Thunder Bay → no new flyers
+  [3451] Andrew & Emily's nofrills - Loyalist Pkwy → no new flyers
+  [3456] Steve's nofrills - Dalton Rd → ['8278035']
+  [3457] John's nofrills - Milton → ['8278009']
+  [3462] John's nofrills - Nobleton → no new flyers
+  [3463] Scott's nofrills - Woodstock → ['8278020']
+  [3465] Lyle's nofrills → no new flyers
+  [3467] Justin & Stacey's nofrills → ['8278022']
+  [3472] Fisher's nofrills - Canrobert St → ['8278037']
+  [3473] Jamie & Jaclyn's - Centre Street → ['8278018']
+  [3474] Rusty's nofrills - Brantford → ['8278028']
+  [3476] Palmieri's nofrills - Newcastle → ['8278028']
+  [3478] Craig & Jess' nofrills - Stratford, ON → no new flyers
+  [3480] Emiliano & Ana's nofrills → ['8278006']
+  [3490] Mike's nofrills → ['8278002']
+  [3493] Jones' nofrills - Silvercrk Pk N → no new flyers
+  [3494] Leonetti's nofrills → ['8278006']
+  [3603] Jordan's's nofrills - Wetaskwin → ['8278288']
+  [3604] Shipley's NF Maple Ridge → ['8278283']
+  [3608] Terry's - Humboldt → ['8278283']
+  [3610] Aaron's no frills → ['8278285']
+  [3616] Steve & Peggy's nofrills Kingston Rd → ['8278007']
+  [3621] Steve & Adele's nofrills → ['8278001']
+  [3625] Brandon & Megan's NF Stittsville, ON → no new flyers
+  [3628] Steve's nofrills → ['8278285']
+  [3631] Richard's nofrills → ['8278006']
+  [3633] Kris's nofrills - Peace River → no new flyers
+  [3636] Dickie's nofrills - Eglinton Av. E → ['8278024']
+  [3639] Brandon's nofrills → ['8278005']
+  [3640] Luciano's nofrills - Alberta Av → ['8278007']
+  [3641] Brandon & Joanny's NO FRILLS Vancouver → ['8278272']
+  [3642] Malloch's nofrills - Burnhamthorpe Rd → no new flyers
+  [3643] Luciano's nofrills - Front St → ['8278006']
+  [3646] XXXX nofrills   Markham Rd → no new flyers
+  [3647] Tom's nofrills - Roblin Blvd Winnipeg → no new flyers
+  [3648] Kurtis' nofrills - Trail → ['8278285']
+  [3649] Chris' nofrills - Edmonton → ['8278283']
+  [3650] Patryck's nofrills → ['8278284']
+  [3654] Mark's nofrills Winners Circ → ['8278027']
+  [3655] XXXX nofrills - Vegreville → ['8278284']
+  [3659] Rob's No Frills #3900 → ['8277994']
+  [3660] Durante's nofrills - Centre St → ['8278009']
+  [3661] Robert's nofrills - Blake St → ['8277997']
+  [3663] Ross' nofrills - Photography Drive → ['8278006']
+  [3664] Mark's nofrills - Fanshawe Park Road → ['8278019']
+  [3665] Gord & Kim's nofrills - Coverdale Dr → no new flyers
+  [3666] Frank's nofrills - Queenston Rd. Hamilton → ['8278010']
+  [3667] Steve & Liz's nofrills - Stouffville → ['8278009']
+  [3668] Franco's nofrills - Hamilton → ['8278007']
+  [3669] Cory & Megan's NOFRILLS High River → no new flyers
+  [3670] Pepin's nofrills - Hastings St → ['8278022']
+  [3671] Jason's nofrills - Jericho Mall → ['8278272']
+  [3672] Mark and Sarah's nofrills - Wallaceburg → ['8278027']
+  [3673] Farzin's nofrills - Main St → no new flyers
+  [3676] Chris & Beth's nofrills - Simcoe St → no new flyers
+  [3677] Tony & Jill's nofrills → ['8278022']
+  [3678] Simon's nofrills - Lethbridge → no new flyers
+  [3679] Brent & Jennie's nofrills - Hamilton Road → ['8278025']
+  [3680] Vi's nofrills - King Street W. → ['8277989']
+  [3681] Tim and Heather's NF Shelburne → no new flyers
+  [3683] Carol’s No Frills → ['8278273']
+  [3684] Peter's Nofrills → ['8278022']
+  [3685] Prakash's NF Edmonton → ['8278281']
+  [3688] Steve & Amanda's nofrills - Bayly St W → ['8278026']
+  [3690] Guthro's nofrills - Acton → ['8278027']
+  [3691] Clements' NF Slave Lake → ['8278285']
+  [3695] Mike's  NF - Toronto, ON → ['8278001']
+  [3697] Mike & Lori 's nofrills - Elizabeth St → ['8278022']
+  [3698] Mike and Lori nofrills Port Union → ['8278009']
+  [3699] Tom's nofrills - Victoria Park Ave → no new flyers
+  [3714] Christine's nofrills - Okotoks → ['8278283']
+  [3715] Rob & Tina’s NF → ['8278020']
+  [3716] Dilip's No Frills → no new flyers
+  [3717] John & Danielle's NF North York, ON → ['8278014']
+  [3728] Rob & Rachael's nofrills → ['8278025']
+  [3732] Aureo's No Frills - Saskatoon → ['8278272']
+  [3733] Brody’s No Frills → ['8278285']
+  [3740] Mills' nofrills - Glencoe → no new flyers
+  [3753] Ryan's nofrills - Welland Ave → no new flyers
+  [3770] Sam’s No Frills → no new flyers
+  [3771] Jim's No Frills → ['8278009']
+  [3776] Ian's nofrills - Edmonton → no new flyers
+  [3779] Adrian's → no new flyers
+  [3786] Joe & Val's nofrills  - Yonge St → ['8278002']
+  [3787] Chris & Tanya’s No Frills → ['8278018']
+  [3789] Chris's nofrills → ['8278022']
+  [3801] Mike & Andreea’s - Stratford, PEI → ['8278096']
+  [3807] Alfie's nofrills - West 4th Ave. → no new flyers
+  [3811] Brook’s No Frills → ['8278282']
+  [3814] Shaun & Felicia's - Shediac → ['8278096']
+  [3907] Tom & Michelle's nofrills - Creditview → ['8278009']
+  [3915] John's nofrills #3915 → ['8278005']
+  [3916] Nadim's nofrills - Oshawa → ['8278026']
+  [3922] Joe & Barb's - Oshawa → no new flyers
+  [3924] Dave's nofrills - Cedarbrae → ['8278006']
+  [3925] Carlo's nofrills - Yonge St. → ['8278006']
+  [3931] Rocca’s No Frills → ['8278033']
+  [3933] James & Jenn's nofrills - Cornwall → ['8278022']
+  [3942] Tina's nofrills - Strathmore → ['8278283']
+  [3946] Rob's nofrills - Airdrie → ['8278283']
+  [3947] Craig's nofrills - Leduc → ['8278283']
+  [3948] Lionel's nofrills - Lacombe → ['8278283']
+  [3968] Dennis' nofrills - Coquitlam → ['8278283']
+  [3969] Darcy's nofrills - Thunder Bay → ['8278276']
+  [3970] Kevin and Amanda's nofrills - Calgary → no new flyers
+  [3976] Joe's nofrills - Invermere → ['8278285']
+  [3978] Crawford's nofrills → ['8278273']
+  [3979] Brad's nofrills - Salmon Arm → ['8278285']
+  [3982] Mark's nofrills - Cochrane → ['8278283']
+  [3983] Sean's nofrills - Stettler → no new flyers
+  [3985] Michael's NOFRILLS Langley → ['8278283']
+  [3989] Chris & Tracey's nofrills - Morinville → ['8278285']
+  [3992] Kevin's nofrills - Olivier → ['8278279']
+  [3993] Jerry's → ['8278283']
+  [3995] Jeb's nofrills - Beaumont → ['8278285']
+  [4012] Phil's nofrills - Argyle Mall → ['8278025']
+  [4036] Allen's NF Midland Jones Rd → ['8278028']
+  [4112] No Frills Topsail → no new flyers
+  [4164] Jordan & Corrina's → ['8278281']
+  [4224] Scott's nofrills - Balmoral Drive → no new flyers
+  [4404] Rounddhouse Centre → ['8278022']
+  [4436] Merv's nofrills - Calgary → ['8278281']
+  [4489] Mike & Rebecca’s nofrills - Whitecourt → ['8278283']
+  [4493] Spataro's nofrills - Chinguacousy Rd., Brampton → no new flyers
+  [5135] Joseph's nofrills → ['8278024']
+  [5139] Esplanade → ['8278038']
+  [5156] Andrew & Emily's nofrills - Loyalist Pkwy → ['8278027']
+  [5174] Karl & Kelly's - Saint John, NB → ['8278093']
+  [5238] Anthony & Nadege’s-Belleville → ['8278032']
+  [5456] Trevor's No Frills → ['8278274']
+  [5457] Ian's nofrills - Edmonton → no new flyers
+  [5458] Sean's nofrills - Stettler → ['8278279']
+  [5459] Gord & Kim's nofrills - Coverdale Dr → ['8278027']
+  [5549] Romeo's No Frills → ['8278285']
+  [5794] Ashley's nofrills - McLaughlin → ['8278025']
+  [6791] Felice's nofrills - Shuter St. → ['8278040']
+  [6792] Hunterhorn No Frills → no new flyers
+  [6793] Pincher Creek - Pincher Creek, AB → no new flyers
+  [6797] Vi & Yu Ling's' - Scarborough, ON → ['8278024']
+  [6798] Joe's nofrills - Cambridge → ['8278017']
+  [6930] David & Mandie's No Frills → ['8278272']
+  [6933] MICHAEL'S NOFRILLS SCARBOROUGH → ['8278040']
+  [6936] Sudbury → ['8278039']
+  [6945] Jesse's - Toronto, ON → ['8278040']
+  [6961] AMY & BRENDAN’S → ['8278283']
+  [6962] Joe & Lily's NF Ottawa → ['8278020']
+  [6964] Jinky's → ['8278281']
+  [6966] No Frills - Travis & Sierra's → ['8278273']
+  [6969] Cynthia's No Frills - Calgary → ['8278273']
+  [6970] Megan's nofrills- Hyde Park → ['8278040']
+  [6971] Ray's nofrills → ['8278283']
+  [7012] Alfredo's NF Burlington Brant → ['8278002']
+  [7026] Nick's and Mira's nofrills-Vic Prk Lawrence → ['8278009']
+  [7031] Lorraine's nofrills - Cold Lake → ['8278283']
+  [7032] Nadim's nofrills - Whitby → ['8278026']
+  [7047] Cosimo's nofrills → ['8277989']
+  [7063] Dino's nofrills - Silver Creek Blvd. → no new flyers
+  [7074] EF Winnipeg St Anne's → ['8278283']
+  [7076] John's nofrills Warden Ave. → ['8278009']
+  [7087] Gino's nofrills → ['8277998']
+  [7134] Jace’s No Frills → ['8278285']
+  [7138] Rob's nofrills → ['8278034']
+  [7141] Topher's nofrills - Notre Dame Ave., Winnipeg → ['8278283']
+  [7146] John & Irish’s NF → ['8278280']
+  [7147] Real & Carolyn’s No Frills → ['8278283']
+  [7159] Marc's nofrills # 3901 → ['8278026']
+  [7166] Justin's nofrills - Whitby → ['8278025']
+  [7167] Harry's nofrills → ['8277999']
+  [7175] Tyler's nofrills - Geraldton → no new flyers
+  [7177] Evan and Ila's NF Sydney → ['8278093']
+  [7181] Paul & Mallory's NO FRILLS → ['8278001']
+  [7182] Dylan's No Frills - Oshawa → ['8278026']
+  [7188] Bergen's nofrills → ['8278022']
+  [7189] Paul & Nancy's nofrills Hwy 17 → no new flyers
+  [7191] Mike & Lori's nofrills - Mckeown Av → ['8277999']
+  [7192] Joe's nofrills → ['8278005']
+  [7227] Chris' nofrills - Renforth Dr. → ['8278036']
+  [7228] Dean's nofrills King St. E → ['8278012']
+  [7229] Nick's nofrills - Paris → ['8278022']
+  [7235] John's No Frills → ['8278283']
+  [7236] Frank’s No Frills, Hamilton → ['8278002']
+  [7392] Dennis' nofrills - Tilbury → ['8278022']
+  [7395] Sheriff's nofrills → ['8278006']
+  [7397] Josh's nofrills - Essex → ['8278027']
+  [7411] Andrew & Shelley's NF Toronto → ['8278006']
+  [7415] Daniel's nofrills → no new flyers
+  [7432] Dean & Barb nofrills - Queen St. → ['8278022']
+  [7444] Dino's - Vaughan, ON → ['8278001']
+  [7487] Paul's nofrills - Innisfail → ['8278285']
+  [7488] Simran's nofrills → ['8278283']
+  [7496] Blake's - St. Catharines, ON → ['8278003']
+  [7498] John's nofrills - Nobleton → ['8278013']
+  [7499] DYLAN & GALEN’S → ['8278283']
+  [7502] Dilip's No Frills → ['8278025']
+  [7503] Jones' nofrills - Silvercrk Pk N → ['8278024']
+  [7504] Spataro's nofrills - Chinguacousy Rd., Brampton → ['8278025']
+  [7505] DaCosta's nofrills - Markham Plaza/Hwy 7 → ['8277995']
+  [7507] Stephen’s No Frills → ['8278282']
+  [7508] Mario & Selina's nofrills-Royal York → ['8278000']
+  [7509] Carlo's nofrills → no new flyers
+  [7512] Tom's nofrills - Victoria Park Ave → ['8277990']
+  [7514] Grant's nofrills - Kingston → ['8278027']
+  [7515] Simon's nofrills - Lethbridge → ['8278285']
+  [7518] BRAMPTON → ['8278023']
+  [7527] Malloch's nofrills - Burnhamthorpe Rd → ['8278009']
+  [7530] Walsh's No Frills → ['8278283']
+  [7531] Scott's nofrills - Balmoral Drive → ['8278029']
+  [7532] Joe & Barb's - Oshawa → ['8278025']
+  [7540] Tim and Heather's NF Shelburne → ['8278022']
+  [7542] Brian's Nofrills → ['8278025']
+  [7578] Dino's nofrills - Silver Creek Blvd. → ['8277991']
+  [7579] Evan & Ila's No Frills → ['8278273']
+  [7580] Alan's nofrills - Timmins → ['8277999']
+  [7648] Cliff's No Frills → ['8278093']
+  [7649] Tyler's nofrills-Dorchester Road → ['8278028']
+  [7651] Tejus & Raman's - Edmonton, AB → ['8278283']
+  [7655] Kevin and Amanda's nofrills - Calgary → no new flyers
+  [7763] Connor & Kennedy’s → ['8278096']
+  [7909] Paul & Nancy's nofrills Hwy 17 → ['8278018']
+  [7911] Rob's nofrills - Toronto → ['8278011']
+  [7919] Tony & Sam's No Frills → ['8278283']
+  [7921] Tim & Sue's nofrills - Pacific Ave → ['8278015']
+  [7922] Tobi's - Quesnel, BC → ['8278283']
+  [7928] Lenora's - St Paul, AB → ['8278283']
+  [7930] Nicholas & Megan's - Drumheller, AB → ['8278283']
+  [7934] Sarangan's NOFRILLS Brampton → ['8278007']
+  [7935] Ted's nofrills - Kenora → ['8278278']
+  [7936] Dino's nofrills - Avenue Rd → ['8277996']
+  [7937] George's NF Toronto Broadview → ['8278008']
+  [7938] NF Gambo - Gambo, NFLD → ['8278095']
+  [7940] Brian & Ricki's - Midland, ON → ['8278037']
+  [7941] JORDAN'S → ['8278038']
+  [7942] Chris & Samia's - Nepean, ON → ['8278020']
+  [7944] Eric's nofrills - Chestermere → ['8278283']
+  [7947] Dani & Matt's → ['8278032']
+  [7949] Joe's nofrills - Korah Rd → ['8278005']
+  [7951] Alessandro's → ['8278039']
+  [7952] Bo's → ['8278038']
+  [7953] Ray's - Kelowna, BC → ['8278273']
+  [7954] Vito's nofrills - Keele St → ['8277992']
+  [7955] Mitch & Alana's - London, ON → ['8278040']
+  [7956] Ross & Lindsay's nofrills → ['8278025']
+  [7961] Raman's No Frills → ['8278006']
+  [7963] Roy's nofrills - Dartmouth → ['8278094']
+  [7965] Stephen's nofrills -Eglinton Ave. → ['8278024']
+  [7966] Darwin's nofrills - Wainwright → ['8278286']
+  [7967] Chris' nofrills - Goulet St. Winnipeg → ['8278272']
+  [7994] Ken's nofrills - Langley → ['8278275']
+  [7995] Aaron & Katrina's - Grand Prairie → ['8278283']
+  [7996] Ted’s No Frills Winnipeg → ['8278283']
+  [8000] Eric's nofrills - Waterdown → ['8278005']
+  [8008] Ivan & Karen's → ['8278283']
+  [8178] Taylor's NF → ['8278022']
+  [8192] Jim’s-St. Catherine’s → ['8278012']
+  [8998] Joe & Cassy’s → ['8278013']
+  [8999] Johnny’s-Ottawa → ['8278020']
+  [9474] Walsh's nofrills - Edmonton → ['8278273']
+  [9478] Cliff's No Frills → ['8278095']
+  [9479] Paolo's nofrills - Brampton → ['8278020']
+  [9482] Justin’s NF → ['8278280']
+  [9532] Gordon's nofrills - East Hastings → ['8278281']
+  [9535] Francesco's - Fredericton → no new flyers
+  [9536] Ian's nofrills- McAllister Saint John → ['8278096']
+  [9537] Ken's No Frills - Summerside → ['8278096']
+  [9547] Peter’s NF Burlington Plains → ['8278038']
+  [9555] Mike & Grace's nofrills → ['8278031']
+  [9566] Tony & Kathy's → ['8278020']
+  [9572] Edwards No Frills Kelowna → ['8278273']
+  [9573] No Frills → ['8278273']
+  [9577] Chemalnus → ['8278273']
+  [9578] Andy's → ['8278273']
+  [9580] Bathurst - NB → no new flyers
+  [9584] PJ's nofrills - College St W → ['8278038']
+  [9585] Chad & Maegan's → ['8278040']
+  [9586] Jordan's → ['8278273']
+  [9689] Michael's nofrills - Silver Star Bvd → ['8278024']
+  [9694] Muhammad's No Frills → ['8278272']
+  [9775] Paul & Adele's nofrills - Upper Paradise Rd. → no new flyers
+  [9776] Summerhill nofrills - Ajax → ['8278024']
+  [9779] Dennis' No Frills → ['8278272']
+  [9781] NF Gambo - Gambo, NFLD → ['8278098']
+  [9782] Andy & Nick’s No Frills → no new flyers
+  [9785] Chris and Karen nofrills - Yonge St → ['8278009']
+  [9786] Andrew and Jessica’s nofrills - High River → ['8278283']
+  [9796] Scott's No Frills → no new flyers
+  [9797] Daniel & Alexandra’s nofrills → ['8278041']
+  [9799] Jeff & Holly's - Stittsville, ON → ['8278010']
+  [9999] Ross & Lindsay's NOFRILLS Cambridge → no new flyers
+  [5134] Pam & Steve’s nofrills → ['8277999']
+  [5567] Nathiel & Maggie's nofrills → ['8278035']
+  [6750] Dean's nofrills → ['8278028']
+  [7017] Tara’s no frills → ['8278037']
+  [8564] Walker's → ['8278032']
+  [9541] John's nofrills → ['8278282']
+  [9557] Carter's nofrills → ['8278273']
+  [9561] Carmen's nofrills → ['8278273']
+
+  314 new publication entries across 381 stores
+  74 unique new publication(s) to download
+  Appended 314 rows to data/nofrills/store_flyers.parquet
+New publication entries added to store_flyers.parquet: 314
+Unique new publications to download: 74
+
+Phase 2: fetching products for each new publication…
+
+  [8278020] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    338 products
+  [8278027] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    308 products
+  [8278025] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    314 products
+  [8277993] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    315 products
+  [8278002] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    342 products
+  [8278001] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    358 products
+  [8278019] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    354 products
+  [8278037] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    293 products
+  [8278038] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    133 products
+  [8278005] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    324 products
+  [8278022] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    320 products
+  [8278036] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    311 products
+  [8278009] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    346 products
+  [8278006] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    334 products
+  [8278285] Weekly Flyer  (2026-12-17T03:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    296 products
+  [8278040] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    109 products
+  [8278095] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T22:59:59-05:00)
+    219 products
+  [8278097] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T22:59:59-05:00)
+    266 products
+  [8278283] Weekly Flyer  (2026-12-17T03:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    314 products
+  [8278026] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    326 products
+  [8278028] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    316 products
+  [8278030] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    299 products
+  [8277988] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    325 products
+  [8277997] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    297 products
+  [8278279] Weekly Flyer  (2026-12-17T03:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    278 products
+  [8278272] Weekly Flyer  (2026-12-17T03:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    281 products
+  [8282057] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T22:59:59-05:00)
+    265 products
+  [8278281] Weekly Flyer  (2026-12-17T03:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    296 products
+  [8278099] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T22:59:59-05:00)
+    249 products
+  [8278273] Weekly Flyer  (2026-12-17T03:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    293 products
+  [8278288] Weekly Flyer  (2026-12-17T03:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    263 products
+  [8278035] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    305 products
+  [8278018] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    322 products
+  [8278007] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    318 products
+  [8278024] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    330 products
+  [8278284] Weekly Flyer  (2026-12-17T03:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    315 products
+  [8277994] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    327 products
+  [8278010] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    330 products
+  [8277989] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    319 products
+  [8278014] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    334 products
+  [8278096] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T22:59:59-05:00)
+    265 products
+  [8278282] Weekly Flyer  (2026-12-17T03:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    302 products
+  [8278033] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    309 products
+  [8278276] Weekly Flyer  (2026-12-17T03:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    326 products
+  [8278093] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T22:59:59-05:00)
+    265 products
+  [8278032] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    317 products
+  [8278274] Weekly Flyer  (2026-12-17T03:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    299 products
+  [8278017] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    302 products
+  [8278039] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    121 products
+  [8277998] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    285 products
+  [8278034] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    326 products
+  [8278280] Weekly Flyer  (2026-12-17T03:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    284 products
+  [8277999] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    308 products
+  [8278012] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    312 products
+  [8278003] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    340 products
+  [8278013] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    300 products
+  [8277995] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    331 products
+  [8278000] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    306 products
+  [8277990] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    303 products
+  [8278023] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    316 products
+  [8278029] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    314 products
+  [8277991] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    339 products
+  [8278011] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    328 products
+  [8278015] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    318 products
+  [8278278] Weekly Flyer  (2026-12-17T03:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    320 products
+  [8277996] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    313 products
+  [8278008] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    316 products
+  [8277992] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    331 products
+  [8278094] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T22:59:59-05:00)
+    268 products
+  [8278286] Weekly Flyer  (2026-12-17T03:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    297 products
+  [8278275] Weekly Flyer  (2026-12-17T03:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    311 products
+  [8278031] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    335 products
+  [8278098] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T22:59:59-05:00)
+    249 products
+  [8278041] Weekly Flyer  (2026-12-17T00:00:00-05:00 → 2026-12-24T23:59:59-05:00)
+    82 products
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 74
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-17 18:31:45 UTC
+Elapsed      : 1m 32s
+
+
+Done.  Verbose log → logs/nofrills/2026-12-17_verbose.log
+       Summary log → logs/nofrills/2026-12-17_summary.log
+
