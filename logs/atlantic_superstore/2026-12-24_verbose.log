@@ -1,0 +1,125 @@
+=== Atlantic Superstore Flyer Fetch — 2026-12-24 ===
+Run started : 2026-12-24 19:48:03 UTC
+
+Loaded 67 stores from data/atlantic_superstore/stores.parquet
+
+Stores loaded: 67
+Loaded store_flyers.parquet (1957 publication entries)
+
+Phase 1: fetching publications per store…
+
+  [38] Testing Store → no new flyers
+  [309] Antigonish Superstore → ['8288908']
+  [311] Millidgeville Superstore → ['8288907']
+  [312] Amherst Superstore → ['8288908']
+  [313] Tantallon Superstore → ['8288908']
+  [314] Summerside Superstore → ['8288908']
+  [315] Oromocto Superstore → ['8288907']
+  [316] Tracadie Superstore → ['8288909']
+  [317] Port Hawkesbury Superstore → ['8288905']
+  [318] Kingston Superstore → ['8288908']
+  [321] North Sydney Superstore → ['8288905']
+  [325] Edmundston Superstore → no new flyers
+  [326] Trinity  Superstore → ['8288902']
+  [329] Nashwaaksis Superstore → ['8288907']
+  [331] Liverpool Superstore → ['8288900']
+  [332] Miramichi Superstore → ['8288907']
+  [336] Truro Superstore → ['8288906']
+  [337] Bridgewater Superstore → ['8288908']
+  [339] Digby Superstore → ['8288906']
+  [341] Fredericton Superstore → ['8288909']
+  [344] New Minas Superstore → ['8288906']
+  [350] Moncton Superstore → ['8288904']
+  [351] Lower Sackville Superstore → ['8288903']
+  [352] Dartmouth Superstore → ['8288908']
+  [353] Saint John Superstore → ['8288904']
+  [354] HaliFax Superstore → ['8288906']
+  [357] Bathurst Superstore → ['8288897']
+  [358] Bayers Lake Superstore → ['8288903']
+  [359] Chatham Superstore → ['8288898']
+  [361] Riverview Superstore → ['8288904']
+  [362] Atholville Superstore → ['8288904']
+  [364] Kennebecasis Valley Market → ['8288909']
+  [366] St. Stephen Superstore → ['8288907']
+  [367] Porter's Lake Superstore → ['8288906']
+  [368] New Glasgow Superstore → ['8288903']
+  [369] Barrington St. Superstore → ['8288906']
+  [372] Yarmouth Superstore → ['8288908']
+  [373] Sydney River Superstore → ['8288906']
+  [374] Woodstock Superstore → ['8288909']
+  [375] Elmsdale Superstore → ['8288906']
+  [376] Charlottetown Superstore → ['8288901']
+  [377] Windsor Superstore → ['8288899']
+  [378] BedFord Superstore → ['8288908']
+  [379] Joseph Howe Superstore → ['8288903']
+  [380] Braemar Drive Superstore → ['8288906']
+  [383] Quinpool Superstore → ['8288906']
+  [384] Cole Harbour Superstore → ['8288906']
+  [385] Glace Bay Superstore → ['8288906']
+  [386] West Royalty Superstore → ['8288906']
+  [388] Montague Superstore → ['8288906']
+  [389] Sussex Superstore → ['8288909']
+  [396] Grand Falls Superstore → ['8288909']
+  [626] Daniel's YIG St George → no new flyers
+  [685] Francis' YIG Lunenburg → no new flyers
+  [906] Bay Roberts Dominion → no new flyers
+  [913] Carbonear Dominion → no new flyers
+  [922] Pearlgate Dominion → no new flyers
+  [923] Longpond Dominion → no new flyers
+  [924] Cabot Square Dominion → no new flyers
+  [925] Stephenville Dominion → no new flyers
+  [926] Corner Brook Dominion → no new flyers
+  [927] Gander Dominion → no new flyers
+  [928] Grand Falls Dominion → no new flyers
+  [934] Memorial Stadium Dominion → no new flyers
+  [935] Blackmarsh Road Dominion → no new flyers
+  [2552] Bedford West → ['8288906']
+  [7526] RASS DIEPPE → ['8288907']
+
+  52 new publication entries across 67 stores
+  13 unique new publication(s) to download
+  Appended 52 rows to data/atlantic_superstore/store_flyers.parquet
+New publication entries added to store_flyers.parquet: 52
+Unique new publications to download: 13
+
+Phase 2: fetching products for each new publication…
+
+  [8288908] Weekly Flyer  (2026-12-27T00:00:00-05:00 → 2026-12-29T23:59:59-05:00)
+    302 products
+  [8288907] Weekly Flyer  (2026-12-27T00:00:00-05:00 → 2026-12-29T23:59:59-05:00)
+    286 products
+  [8288909] Weekly Flyer  (2026-12-27T00:00:00-05:00 → 2026-12-29T23:59:59-05:00)
+    311 products
+  [8288905] Weekly Flyer  (2026-12-27T00:00:00-05:00 → 2026-12-29T23:59:59-05:00)
+    262 products
+  [8288902] Weekly Flyer  (2026-12-27T00:00:00-05:00 → 2026-12-29T23:59:59-05:00)
+    294 products
+  [8288900] Weekly Flyer  (2026-12-27T00:00:00-05:00 → 2026-12-29T23:59:59-05:00)
+    270 products
+  [8288906] Weekly Flyer  (2026-12-27T00:00:00-05:00 → 2026-12-29T23:59:59-05:00)
+    277 products
+  [8288904] Weekly Flyer  (2026-12-27T00:00:00-05:00 → 2026-12-29T23:59:59-05:00)
+    304 products
+  [8288903] Weekly Flyer  (2026-12-27T00:00:00-05:00 → 2026-12-29T23:59:59-05:00)
+    295 products
+  [8288897] Weekly Flyer  (2026-12-27T00:00:00-05:00 → 2026-12-29T23:59:59-05:00)
+    317 products
+  [8288898] Weekly Flyer  (2026-12-27T00:00:00-05:00 → 2026-12-29T23:59:59-05:00)
+    277 products
+  [8288901] Weekly Flyer  (2026-12-27T00:00:00-05:00 → 2026-12-29T23:59:59-05:00)
+    285 products
+  [8288899] Weekly Flyer  (2026-12-27T00:00:00-05:00 → 2026-12-29T23:59:59-05:00)
+    283 products
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 13
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-24 19:48:18 UTC
+Elapsed      : 0m 15s
+
+
+Done.  Verbose log → logs/atlantic_superstore/2026-12-24_verbose.log
+       Summary log → logs/atlantic_superstore/2026-12-24_summary.log
+
