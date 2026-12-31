@@ -1,0 +1,84 @@
+=== Zehrs Flyer Fetch — 2026-12-31 ===
+Run started : 2026-12-31 20:46:35 UTC
+
+Loaded 44 stores from data/zehrs/stores.parquet
+
+Stores loaded: 44
+Loaded store_flyers.parquet (1437 publication entries)
+
+Phase 1: fetching publications per store…
+
+  [26] TEST STORE → no new flyers
+  [500] Zehrs Clairfiled → ['8294962']
+  [505] Zehrs Bradford → ['8294962']
+  [507] Zehrs Essa Road → ['8294963']
+  [509] Zehrs Alliston → ['8294962']
+  [514] Zehrs Duckworth → ['8294962']
+  [515] Zehrs Hiway Centre → ['8294965']
+  [519] Zehrs Caledonia → ['8294962']
+  [520] Zehrs Keswick → ['8294962']
+  [521] Zehrs Malden Road → ['8294962']
+  [522] Zehrs Pen Centre → ['8294963']
+  [523] Zehrs Stanley Park → ['8294964']
+  [524] Zehrs Beechwood → ['8294964']
+  [525] Zehrs Glenridge → ['8294964']
+  [528] Zehrs Conestoga → ['8294964']
+  [529] Zehrs Parkway Mall → ['8294963']
+  [530] Zehrs Pioneer Park → ['8294964']
+  [531] Zehrs Hartsland → ['8294962']
+  [532] Zehrs Goderich → ['8294962']
+  [533] Zehrs Cambridge Cntr → ['8294964']
+  [535] Zehrs Listowel → ['8294962']
+  [536] Zehrs Geneva Street → ['8294962']
+  [537] Zehrs Niagara → ['8294963']
+  [538] Zehrs Eramosa → ['8294962']
+  [539] Zehrs Fergus → ['8294962']
+  [540] Zehrs Fairview → ['8294962']
+  [543] Zehrs King George → ['8294962']
+  [545] Zehrs Hespeler → ['8294964']
+  [550] Zehrs Welland → ['8294962']
+  [552] Zehrs Uxbridge → ['8294962']
+  [554] Zehrs Orangeville → ['8294962']
+  [557] Zehrs Stratford → ['8294963']
+  [558] Zehrs Bolton → no new flyers
+  [559] Zehrs Imperial → ['8294962']
+  [560] Zehrs Laurentian → ['8294964']
+  [563] Zehrs Owen Sound → ['8294962']
+  [565] Zehrs Big Bay Point → ['8294962']
+  [570] Zehrs Tillsonburg → ['8294962']
+  [572] Zehrs Kingsville → ['8294963']
+  [573] Zehrs St Clair Beach → ['8294962']
+  [576] Zehrs South Cambridge → ['8294964']
+  [579] Zehrs Woodstock → ['8294962']
+  [580] Zehrs Orillia → ['8294962']
+  [6583] Zehrs Bayfield → ['8294962']
+
+  42 new publication entries across 44 stores
+  4 unique new publication(s) to download
+  Appended 42 rows to data/zehrs/store_flyers.parquet
+New publication entries added to store_flyers.parquet: 42
+Unique new publications to download: 4
+
+Phase 2: fetching products for each new publication…
+
+  [8294962] Weekly Flyer  (2026-12-30T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    209 products
+  [8294963] Weekly Flyer  (2026-12-30T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    221 products
+  [8294965] Weekly Flyer  (2026-12-30T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    221 products
+  [8294964] Weekly Flyer  (2026-12-30T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    209 products
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 4
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-31 20:46:42 UTC
+Elapsed      : 0m 7s
+
+
+Done.  Verbose log → logs/zehrs/2026-12-31_verbose.log
+       Summary log → logs/zehrs/2026-12-31_summary.log
+

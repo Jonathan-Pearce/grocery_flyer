@@ -1,0 +1,363 @@
+=== Sobeys Flyer Fetch — 2026-12-31 ===
+Run started : 2026-12-31 20:47:40 UTC
+
+Loaded 267 stores from data/sobeys/stores.parquet
+
+Stores loaded: 267
+Loaded store_flyers.parquet (7859 publication entries)
+
+Phase 1: fetching publications per store…
+
+  [100] Sobeys Stellarton → ['8301567', '8293090']
+  [175] Sobeys Wholesale Cash & Carry Saint John → no new flyers
+  [176] Sobeys Wholesale Cash & Carry Truro → no new flyers
+  [194] Sobeys Wholesale Cash & Carry Stellarton → no new flyers
+  [227] Sobeys Wholesale Cash & Carry Sydney → no new flyers
+  [232] Sobeys Pictou → ['8301567', '8293090']
+  [233] Sobeys Lansdowne → ['8301568', '8293091']
+  [235] Sobeys Wholesale Cash & Carry Corner Brook → no new flyers
+  [292] Sobeys Newcastle → ['8301568', '8293091']
+  [320] Sobeys Torbay Road → ['8301572', '8293095']
+  [321] Sobeys Spryfield → ['8301567', '8293090']
+  [322] Sobeys Bridgewater → ['8301567', '8293090']
+  [323] Sobeys Barrington Passage → ['8301567', '8293090']
+  [328] Sobeys Glace Bay Reserve St → ['8301567', '8293090']
+  [329] Sobeys Timberlea → ['8301567', '8293090']
+  [340] Sobeys Topsail Road → ['8301572', '8293095']
+  [348] Sobeys Mountain Road → ['8301571', '8293094']
+  [349] Sobeys Brookside Mall → ['8301568', '8293091']
+  [370] Sobeys Aberdeen Mall → ['8301567', '8293090']
+  [375] Sobeys Uptown Centre → ['8301568', '8293091']
+  [470] Sobeys New Waterford → ['8301567', '8293090']
+  [495] Sobeys Rothesay → ['8301568', '8293091']
+  [510] Sobeys North Sydney → ['8301567', '8293090']
+  [515] Sobeys Dieppe Regis Street → ['8301571', '8293094']
+  [520] Sobeys Shelburne → ['8301567', '8293090']
+  [548] Sobeys East Point → ['8301568', '8293091']
+  [551] Sobeys Paradise → ['8301572', '8293095']
+  [552] Sobeys Clarenville → ['8301572', '8293095']
+  [554] Sobeys Windsor Street → ['8301567', '8293090']
+  [574] Sobeys Queen Street → ['8301567', '8293090']
+  [580] Sobeys Bedford → ['8301567', '8293090']
+  [586] Sobeys Cole Harbour → ['8301567', '8293090']
+  [588] Sobeys Liverpool → ['8301567', '8293090']
+  [590] Sobeys Long Pond → ['8301572', '8293095']
+  [594] Sobeys Truro → ['8301567', '8293090']
+  [596] Sobeys Antigonish → ['8301567', '8293090']
+  [602] Sobeys Dieppe Paul Street → ['8301571', '8293094']
+  [604] Sobeys Ropewalk Lane → ['8301572', '8293095']
+  [612] Sobeys Yarmouth → ['8301567', '8293090']
+  [621] Sobeys Stratford → ['8301569', '8293092']
+  [622] Sobeys Panavista Drive → ['8301567', '8293090']
+  [628] Sobeys Babineau Drive → ['8301569', '8293092']
+  [630] Sobeys Sydney River → ['8301567', '8293090']
+  [637] Sobeys Maple Grove → ['8300498', '8293089']
+  [639] Sobeys Acton → ['8300497', '8293088']
+  [640] Sobeys Woodstock → ['8296663', '8293085']
+  [641] Sobeys Highland → ['8300496', '8293085']
+  [642] Sobeys Grimsby → ['8300496', '8293085']
+  [644] Sobeys Clayton Park → ['8301567', '8293090']
+  [649] Sobeys Bridgeport → ['8300498', '8293089']
+  [652] Sobeys West Side Plaza → ['8301567', '8293090']
+  [657] Sobeys Ajax → no new flyers
+  [658] Sobeys Grand Falls → ['8301572', '8293095']
+  [659] Sobeys Clark and Hilda → no new flyers
+  [660] Sobeys Elmsdale → ['8301567', '8293090']
+  [664] Sobeys Simcoe → ['8296667', '8293089']
+  [667] Sobeys South Ajax → ['8300498', '8293089']
+  [670] Sobeys Lower Sackville → ['8301567', '8293090']
+  [672] Sobeys Windsor → ['8301567', '8293090']
+  [678] Sobeys Cambridge → ['8300496', '8293085']
+  [680] Sobeys Douglastown → ['8301568', '8293091']
+  [681] Sobeys Kenmount Road → ['8301572', '8293095']
+  [684] Sobeys Tantallon → ['8301567', '8293090']
+  [685] Sobeys Ira Needles → ['8300498', '8293089']
+  [694] Sobeys Extra Ancaster → ['8296663', '8293085']
+  [695] Sobeys Urban Fresh Rosebury Square → ['8294928']
+  [704] Sobeys Port Hawkesbury → ['8301567', '8293090']
+  [707] Sobeys North Park → ['8300498', '8293089']
+  [709] Sobeys Shellard Lane → ['8300498', '8293089']
+  [712] Sobeys Barrie → ['8300497', '8293088']
+  [719] Sobeys Digby → ['8301570', '8293093']
+  [721] Sobeys Montague → ['8301569', '8293092']
+  [725] Sobeys Bedford South → ['8301567', '8293090']
+  [728] Sobeys Prince Street Sydney → ['8301567', '8293090']
+  [729] Sobeys Amherst → ['8301567', '8293090']
+  [736] Sobeys Riverview → ['8301571', '8293094']
+  [738] Sobeys Shediac → ['8301571', '8293094']
+  [739] Sobeys Fall River → ['8301567', '8293090']
+  [742] Sobeys Extra Burlington → ['8296667', '8293089']
+  [743] Sobeys Extra Aurora → ['8296666', '8293088']
+  [744] Sobeys St John’s Howley Estates → ['8301572', '8293095']
+  [746] Sobeys Greenwood → ['8301567', '8293090']
+  [747] Sobeys New Minas → ['8301567', '8293090']
+  [752] Sobeys Sussex → ['8301568', '8293091']
+  [754] Sobeys Campbellton → no new flyers
+  [756] Sobeys Vaughn Harvey → ['8301571', '8293094']
+  [758] Sobeys Russell Lake → ['8301567', '8293090']
+  [772] Sobeys Tacoma Drive → ['8301567', '8293090']
+  [776] Sobeys Penhorn → ['8301567', '8293090']
+  [777] Sobeys Glen Abbey → ['8300498', '8293089']
+  [778] Sobeys Saint John West → ['8301568', '8293091']
+  [783] Sobeys Elmwood Drive → ['8301571', '8293094']
+  [788] Sobeys First Lake → ['8301567', '8293090']
+  [792] Sobeys Marystown → ['8301572', '8293095']
+  [794] Sobeys Vaughan → no new flyers
+  [806] Sobeys Wyse Road → ['8301567', '8293090']
+  [819] Sobeys Urban Fresh High Park → ['8294928']
+  [832] Sobeys Brighton → ['8296667', '8293089']
+  [846] Sobeys Woodstock → ['8301568', '8293091']
+  [849] Sobeys Regent Street → ['8301568', '8293091']
+  [851] Sobeys Whitby → ['8300496', '8293085']
+  [852] Sobeys FischerHallman → ['8300498', '8293089']
+  [855] Sobeys Mount Pearl → ['8301572', '8293095']
+  [857] Sobeys St. John’s → ['8301572', '8293095']
+  [859] Sobeys Beamsville → ['8296666', '8293088']
+  [860] Sobeys Miramichi Road → ['8301568', '8293091']
+  [861] Sobeys Cornerbrook → ['8301572', '8293095']
+  [863] Sobeys North London → ['8296663', '8293085']
+  [865] Sobeys Mayfield → ['8300498', '8293089']
+  [868] Sobeys Granville Street → ['8301569', '8293092']
+  [870] Sobeys University Avenue → ['8301569', '8293092']
+  [871] Sobeys Truro Prince Street → ['8301567', '8293090']
+  [873] Sobeys St. Clair Beach → ['8296666', '8293088']
+  [878] Sobeys Columbia → ['8300498', '8293089']
+  [881] Sobeys Mumford Road → ['8301567', '8293090']
+  [892] Sobeys Bathurst → ['8301571', '8293094']
+  [915] Sobeys Niagara Falls → ['8300498', '8293089']
+  [916] Sobeys Scott and Niagara → ['8300497', '8293088']
+  [925] Sobeys Oshawa → ['8300497', '8293088']
+  [928] Sobeys Jefferson Square → ['8300497', '8293088']
+  [930] Sobeys Urban Fresh – Bathurst & Bloor → no new flyers
+  [933] Sobeys Urban Fresh Yonge and Ballio → ['8294928']
+  [934] Sobeys Urban Fresh Spadina → ['8294928']
+  [938] Sobeys Danforth → ['8300496', '8293085']
+  [939] Sobeys Dupont → no new flyers
+  [1066] Sobeys Thickwood → no new flyers
+  [1072] Sobeys Beaumaris → ['8285717', '8291499']
+  [1130] Sobeys Okotoks → ['8285717', '8291499']
+  [1135] Medicine Hat → no new flyers
+  [1141] Sobeys McKenzie Towne → ['8285717', '8291499']
+  [1514] Sherwood Park → no new flyers
+  [3012] Sobeys Millwoods → ['8285717', '8291499']
+  [3013] Sobeys Meadowbrook → ['8285717', '8291499']
+  [3024] Sobeys College Plaza (Edm) → no new flyers
+  [3038] Sobeys Invermere → ['8285717', '8291499']
+  [3081] Sobeys Upland → ['8285717', '8291499']
+  [3095] Sobeys Thickwood → no new flyers
+  [3096] Sobeys Clearwater → no new flyers
+  [3112] Sobeys Cold Lake → ['8285717', '8291499']
+  [3149] Sobeys Rocky Mtn House → ['8285717', '8291499']
+  [3158] Sobeys Bonnyville → ['8285717', '8291499']
+  [3189] Sobeys Newcastle → no new flyers
+  [3219] Sobeys Birds Hill → ['8285718', '8291500']
+  [3221] Sobeys College Park → no new flyers
+  [3226] Sobeys St. Vital → ['8285718', '8291500']
+  [3232] Sobeys Rivergrove → no new flyers
+  [3699] Fort McMurray → no new flyers
+  [3701] Sherwood Park → no new flyers
+  [4016] Sobeys March Road → ['8300498', '8293089']
+  [4017] Sobeys Parry Sound → ['8296666', '8293088']
+  [4018] Sobeys Amherstburg → ['8296666', '8293088']
+  [4020] Sobeys Reenders → ['8285718', '8291500']
+  [4021] Sobeys Kenaston → ['8285718', '8291500']
+  [4025] Sobeys Silverado → ['8285717', '8291499']
+  [4027] Sobeys Forest Lawn → ['8285717', '8291499']
+  [4028] Sobeys Sylvan Lake → ['8285717', '8291499']
+  [4029] Sobeys Portage La Prairie → ['8285718', '8291500']
+  [4030] Sobeys Unicity → ['8285718', '8291500']
+  [4031] Sobeys Lacombe → ['8285717', '8291499']
+  [4032] Sobeys Airdrie → ['8285717', '8291499']
+  [4033] Sobeys Namao → ['8285717', '8291499']
+  [4045] Sobeys Cornerstone → ['8285717', '8291499']
+  [4048] Sobeys St. Anne’s → ['8285718', '8291500']
+  [4049] Sobeys Clearwater → ['8285717', '8291499']
+  [4053] Sobeys Bridlewood → ['8285717', '8291499']
+  [4054] Sobeys Grant Park → ['8285718', '8291500']
+  [4055] Sobeys Spruce Grove → ['8285717', '8291499']
+  [4056] Sobeys Gaetz South → ['8285717', '8291499']
+  [4058] Sobeys University Park → ['8285719', '8291501']
+  [4059] Sobeys Southbrook → ['8285717', '8291499']
+  [4060] Sobeys Royal Oak → ['8285717', '8291499']
+  [4061] Sobeys Stettler → ['8285717', '8291499']
+  [4062] Sobeys Paris → ['8300498', '8293089']
+  [4064] Sobeys Glendale and Merritt → ['8300497', '8293088']
+  [4065] Sobeys Stonebridge → no new flyers
+  [4066] Sobeys West District → ['8285717', '8291499']
+  [4072] Sobeys Village Mall → no new flyers
+  [4105] Sobeys Gravenhurst → ['8296667', '8293089']
+  [4110] Sobeys Stratford → no new flyers
+  [4116] Sobeys Chatham → ['8296667', '8293089']
+  [4152] Trim & Innes → no new flyers
+  [4154] Sobeys Trim and Innes → ['8296665', '8293087']
+  [4155] Sobeys Extra Oxford and Wonderland → ['8296666', '8293088']
+  [4160] Sobeys Algonquin → ['8296666', '8293088']
+  [4163] Sobeys Blenheim → ['8296663', '8293085']
+  [4164] Sobeys Angus → ['8300498', '8293089']
+  [4167] Sobeys Orleans → ['8296665', '8293087']
+  [4174] Sobeys New Hamburg → ['8300496', '8293085']
+  [4175] Sobeys Kincardine → ['8296666', '8293088']
+  [4176] Sobeys Bradford → ['8300498', '8293089']
+  [4179] Sobeys Fenelon Falls → ['8296666', '8293088']
+  [4575] Fredericton → no new flyers
+  [4712] Sobeys Tillsonburg → ['8296666', '8293088']
+  [4719] Sobeys Extra Milton → ['8296666', '8293088']
+  [4723] Sobeys Urban Fresh Café → no new flyers
+  [4726] Sobeys Laird and Wicksteed → no new flyers
+  [4728] Sobeys Todmorden → ['8300496', '8293085']
+  [4729] Sobeys Northfield → ['8300498', '8293089']
+  [4735] Sobeys Port Colborne → ['8300496', '8293085']
+  [4737] Sobeys – Stone Church → ['8300498', '8293089']
+  [4739] Sobeys Grand Bend → ['8296663', '8293085']
+  [4740] Sobeys Dunnville → ['8296663', '8293085']
+  [4743] Sobeys Urban Fresh Bloor & Islington → ['8296664', '8294928', '8293086']
+  [4747] Sobeys Fort Erie → ['8300497', '8293088']
+  [4761] Sobeys Sutton → ['8300496', '8293085']
+  [4875] Sobeys Sage Creek → ['8285718', '8291500']
+  [4876] Sobeys Thickwood → ['8285717', '8291499']
+  [4978] Sobeys Newcastle → ['8285717', '8291499']
+  [4984] Sobeys Legacy → ['8285717', '8291499']
+  [5006] Fort McMurray → no new flyers
+  [5037] Sobeys Pembina → ['8285718', '8291500']
+  [5040] Sherwood Park → no new flyers
+  [5064] Sobeys Millrise → ['8285717', '8291499']
+  [5068] Sobeys Morinville → ['8285717', '8291499']
+  [5070] Sobeys Hollick Kenyon → ['8285717', '8291499']
+  [5074] Sobeys Cranston → ['8285717', '8291499']
+  [5076] Sobeys Beaumont → ['8285717', '8291499']
+  [5077] Sobeys Lloydminster → ['8285717', '8291499']
+  [5081] Sobeys Estevan → ['8285719', '8291501']
+  [5085] Sobeys Tuscany → ['8285717', '8291499']
+  [5088] Sobeys - Unicity → no new flyers
+  [5089] Sobeys Reenders → no new flyers
+  [5093] Sobeys Preston → ['8285719', '8291501']
+  [5098] Sobeys Steinbach → ['8285718', '8291500']
+  [5109] Sobeys West End → ['8285718', '8291500']
+  [5167] Sobeys Northdale → ['8285718', '8291500']
+  [5170] Sobeys Varsity Common → ['8285719', '8291501']
+  [5176] Sobeys Gimli → ['8285718', '8291500']
+  [5189] Sobeys High River → ['8285717', '8291499']
+  [5190] Sobeys Walker → ['8285717', '8291499']
+  [5191] Sobeys Nolan Hill → ['8285717', '8291499']
+  [5199] Medicine Hat → no new flyers
+  [5382] Sobeys Kildonan → ['8285718', '8291500']
+  [5386] Sobeys Mahogany → ['8285717', '8291499']
+  [5387] Sobeys Riverbend → ['8285717', '8291499']
+  [5395] Sobeys Humboldt → no new flyers
+  [5436] Sobeys Olds → ['8285717', '8291499']
+  [5460] Kelowna → no new flyers
+  [5462] Sobeys Strathcona Square → ['8285717', '8291499']
+  [5463] Sobeys Albert Street → no new flyers
+  [5469] Sobeys Brandon South → no new flyers
+  [5472] Sobeys Rochdale → ['8285719', '8291501']
+  [5473] Sobeys St. Albert → ['8285717', '8291499']
+  [5478] Sobeys Westlock → no new flyers
+  [5479] Sobeys Strathmore → ['8285717', '8291499']
+  [5489] Sobeys Country Hills → ['8285717', '8291499']
+  [5493] Sobeys Slave Lake → ['8285717', '8291499']
+  [5495] Sobeys St. Paul → ['8285717', '8291499']
+  [5499] Sobeys - Sage Creek → no new flyers
+  [5557] Sobeys Wholesale Cash & Carry Winnipeg → no new flyers
+  [6712] Sobeys Towerhill → ['8296666', '8293088']
+  [6713] Sobeys Peterborough → ['8296667', '8293089']
+  [6715] Sobeys Fonthill → ['8300496', '8293085']
+  [6729] Sobeys South Pelham → ['8300496', '8293085']
+  [7368] Sobeys Alcona Beach → ['8300497', '8293088']
+  [7383] Sobeys Queensway → ['8300498', '8293089']
+  [7466] Sobeys Orangeville → ['8300498', '8293089']
+  [8812] Safeway Calgary → no new flyers
+  [8823] #20, 1818 Centre Street NE → no new flyers
+  [9503] Sobeys Gaetz South → no new flyers
+  [9506] Sobeys Lakeland Ridge → no new flyers
+  [9507] Sobeys Nottingham → no new flyers
+  [9510] Sobeys Belmont → no new flyers
+  [9517] Sobeys North Battleford → ['8285719', '8291501']
+  [9518] Sobeys Brandon South → ['8285718', '8291500']
+  [9522] Sobeys Edson → ['8285717', '8291499']
+  [9529] Sobeys Belmont → ['8285717', '8291499']
+
+  437 new publication entries across 267 stores
+  32 unique new publication(s) to download
+  Appended 437 rows to data/sobeys/store_flyers.parquet
+New publication entries added to store_flyers.parquet: 437
+Unique new publications to download: 32
+
+Phase 2: fetching products for each new publication…
+
+  [8301567] Weekly Flyer- Atlantic  (2027-01-01T00:00:00-05:00 → 2027-01-06T22:59:59-05:00)
+    384 products
+  [8293090] Natural and Wellness Booklet - Atlantic  (2027-01-01T00:00:00-05:00 → 2027-02-10T23:59:59-05:00)
+    79 products
+  [8301568] Weekly Flyer- Atlantic  (2027-01-01T00:00:00-05:00 → 2027-01-06T22:59:59-05:00)
+    393 products
+  [8293091] Natural and Wellness Booklet - Atlantic  (2027-01-01T00:00:00-05:00 → 2027-02-10T23:59:59-05:00)
+    79 products
+  [8301572] Weekly Flyer- Atlantic  (2027-01-01T00:00:00-05:00 → 2027-01-06T22:59:59-05:00)
+    384 products
+  [8293095] Natural and Wellness Booklet - Atlantic  (2027-01-01T00:00:00-05:00 → 2027-02-10T23:59:59-05:00)
+    79 products
+  [8301571] Weekly Flyer- Atlantic  (2027-01-01T00:00:00-05:00 → 2027-01-06T22:59:59-05:00)
+    393 products
+  [8293094] Natural and Wellness Booklet - Atlantic  (2027-01-01T00:00:00-05:00 → 2027-02-10T23:59:59-05:00)
+    79 products
+  [8301569] Weekly Flyer- Atlantic  (2027-01-01T00:00:00-05:00 → 2027-01-06T22:59:59-05:00)
+    384 products
+  [8293092] Natural and Wellness Booklet - Atlantic  (2027-01-01T00:00:00-05:00 → 2027-02-10T23:59:59-05:00)
+    79 products
+  [8300498] Weekly Flyer - Ontario  (2027-01-01T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    409 products
+  [8293089] Natural and Wellness Booklet - Ontario  (2027-01-01T00:00:00-05:00 → 2027-02-10T23:59:59-05:00)
+    79 products
+  [8300497] Weekly Flyer - Ontario  (2027-01-01T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    410 products
+  [8293088] Natural and Wellness Booklet - Ontario  (2027-01-01T00:00:00-05:00 → 2027-02-10T23:59:59-05:00)
+    79 products
+  [8296663] Weekly Flyer - Ontario  (2027-01-01T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    397 products
+  [8293085] Natural and Wellness Booklet - Ontario  (2027-01-01T00:00:00-05:00 → 2027-02-10T23:59:59-05:00)
+    79 products
+  [8300496] Weekly Flyer - Ontario  (2027-01-01T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    398 products
+  [8296667] Weekly Flyer - Ontario  (2027-01-01T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    408 products
+  [8294928] Weekly Flyer - Urban Fresh  (2027-01-01T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    42 products
+  [8301570] Weekly Flyer- Atlantic  (2027-01-01T00:00:00-05:00 → 2027-01-06T22:59:59-05:00)
+    384 products
+  [8293093] Natural and Wellness Booklet - Atlantic  (2027-01-01T00:00:00-05:00 → 2027-02-10T23:59:59-05:00)
+    79 products
+  [8296666] Weekly Flyer - Ontario  (2027-01-01T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    409 products
+  [8285717] Weekly Flyer - West  (2027-01-01T02:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    404 products
+  [8291499] Natural and Wellness Booklet - West  (2027-01-01T02:00:00-05:00 → 2027-02-10T23:59:59-05:00)
+    79 products
+  [8285718] Weekly Flyer - West  (2027-01-01T02:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    401 products
+  [8291500] Natural and Wellness Booklet - West  (2027-01-01T02:00:00-05:00 → 2027-02-10T23:59:59-05:00)
+    79 products
+  [8285719] Weekly Flyer - West  (2027-01-01T02:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    401 products
+  [8291501] Natural and Wellness Booklet - West  (2027-01-01T02:00:00-05:00 → 2027-02-10T23:59:59-05:00)
+    79 products
+  [8296665] Weekly Flyer - Ontario  (2027-01-01T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    398 products
+  [8293087] Natural and Wellness Booklet - Ontario  (2027-01-01T00:00:00-05:00 → 2027-02-10T23:59:59-05:00)
+    79 products
+  [8296664] Weekly Flyer - Ontario  (2027-01-01T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    397 products
+  [8293086] Natural and Wellness Booklet - Ontario  (2027-01-01T00:00:00-05:00 → 2027-02-10T23:59:59-05:00)
+    79 products
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 32
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-31 20:48:24 UTC
+Elapsed      : 0m 44s
+
+
+Done.  Verbose log → logs/sobeys/2026-12-31_verbose.log
+       Summary log → logs/sobeys/2026-12-31_summary.log
+

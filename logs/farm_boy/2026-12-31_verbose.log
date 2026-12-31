@@ -1,0 +1,86 @@
+=== Farm Boy Flyer Fetch — 2026-12-31 ===
+Run started : 2026-12-31 20:50:40 UTC
+
+Loaded 52 stores from data/farm_boy/stores.parquet
+
+Stores loaded: 52
+Loaded store_flyers.parquet (1558 publication entries)
+
+Phase 1: fetching publications per store…
+
+  [1] Cornwall → ['8295132']
+  [4] Nepean → ['8295132']
+  [5] Hillside → ['8295132']
+  [6] Terry Fox → ['8295132']
+  [7] Blossom Park → ['8295132']
+  [8] Orléans → no new flyers
+  [9] Barrhaven → ['8295132']
+  [10] Blue Heron → ['8295132']
+  [11] Kanata Signature Centre → ['8295132']
+  [14] Britannia → ['8295132']
+  [16] Place d'Orléans → ['8295132']
+  [17] Kingston → ['8295132']
+  [18] Train Yards → ['8295132']
+  [19] London → ['8295132']
+  [20] London - Fanshawe → ['8295132']
+  [21] Beaverbrook → ['8295132']
+  [22] Whitby → ['8295132']
+  [23] Fairway Plaza → ['8295132']
+  [24] Brantford → ['8295132']
+  [25] Farm Boy McRae Avenue → ['8295132']
+  [26] Cambridge → ['8295132']
+  [27] Pickering → ['8295132']
+  [28] Etobicoke → ['8295132']
+  [29] Ottawa Rideau → ['8295132']
+  [30] Hamilton → ['8295132']
+  [31] Oakwoods Centre → ['8295132']
+  [32] Lakeshore Blvd E → ['8295132']
+  [33] Burlington → ['8295132']
+  [34] St.Catharines → ['8295132']
+  [35] Metcalfe - Ottawa → ['8295132']
+  [36] Newmarket → ['8295132']
+  [37] Toronto - Bay & College → ['8295132']
+  [38] Toronto – Yonge & Soudan → ['8295132']
+  [39] Waterloo → ['8295132']
+  [40] Toronto Front & Bathurst → ['8295132']
+  [41] Richmond Hill → ['8295132']
+  [42] Farm Boy Harbourfront → ['8295132']
+  [43] Greenbank → ['8295132']
+  [44] Oakville - Bronte → ['8295132']
+  [45] Farm Boy Aukland → ['8295132']
+  [46] Dupont & Christie → ['8295132']
+  [47] Stone Road Guelph → ['8295132']
+  [48] Barrie → ['8295132']
+  [49] St. Clair → ['8295132']
+  [50] Aurora → ['8295132']
+  [51] Toronto - Sugar Wharf → ['8295132']
+  [52] Oshawa → ['8295132']
+  [54] Port Credit → ['8295132']
+  [55] Burlington South → ['8295132']
+  [56] Laird Drive → ['8295132']
+  [57] Hazeldean → ['8295132']
+  [58] Collingwood → ['8295132']
+
+  51 new publication entries across 52 stores
+  1 unique new publication(s) to download
+  Appended 51 rows to data/farm_boy/store_flyers.parquet
+New publication entries added to store_flyers.parquet: 51
+Unique new publications to download: 1
+
+Phase 2: fetching products for each new publication…
+
+  [8295132] Weekly  (2027-01-02T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    92 products
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 1
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-31 20:50:48 UTC
+Elapsed      : 0m 7s
+
+
+Done.  Verbose log → logs/farm_boy/2026-12-31_verbose.log
+       Summary log → logs/farm_boy/2026-12-31_summary.log
+
