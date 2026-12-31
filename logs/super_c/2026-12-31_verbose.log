@@ -1,0 +1,154 @@
+=== Super C Flyer Fetch — 2026-12-31 ===
+Run started : 2026-12-31 20:52:57 UTC
+
+Loaded 120 stores from data/super_c/stores.parquet
+
+Stores loaded: 120
+Loaded store_flyers.parquet (5017 flyer entries)
+
+Phase 1: fetching flyer listings per store…
+
+  [304] VANIER → ['84477']
+  [312] ST-REMI → ['84477']
+  [423] BEAUPORT → ['84477']
+  [425] NEUFCHATEL → ['84477']
+  [426] STE-FOY → ['84477']
+  [427] RIMOUSKI → ['84477']
+  [428] THETFORD MINES → ['84477']
+  [429] VICTORIAVILLE → ['84477']
+  [430] LEVIS → ['84477']
+  [431] ST-JEAN-CHRYSOSTOME → ['84477']
+  [432] CHICOUTIMI → ['84477']
+  [433] JONQUIERE → ['84477']
+  [434] CAP-DE-LA-MADELEINE → ['84477']
+  [435] TROIS-RIVIERES → ['84477']
+  [436] TROIS-RIVIERES OUEST → ['84477']
+  [437] SHAWINIGAN → ['84477']
+  [438] POINTE-AUX-TREMBLES → ['84477']
+  [439] HENRI-BOURASSA → ['84477']
+  [440] ST-LEONARD → ['84477']
+  [441] MONTREAL PIE-IX - ONTARIO → ['84477']
+  [442] MONTREAL PIE-IX ET JARRY → ['84477']
+  [443] ATWATER → ['84477']
+  [444] N.D.G. - ST-JACQUES → ['84477']
+  [445] BELOEIL → ['84477']
+  [446] LAVAL CONDORDE → ['84477']
+  [447] LAVAL DES LAURENTIDES → ['84477']
+  [448] FABREVILLE LAVAL → ['84477']
+  [450] STE-DOROTHEE → ['84477']
+  [451] LASALLE BL NEWMAN → ['84477']
+  [452] PIERREFONDS → ['84477']
+  [454] FLEURIMONT → ['84477']
+  [455] SHERBROOKE BELVEDERE → ['84477']
+  [456] SHERBROOKE-PORTLAND → ['84477']
+  [457] DRUMMONDVILLE → ['84477']
+  [458] GRANBY → ['84477']
+  [459] COWANSVILLE → ['84477']
+  [460] SAINT-HYACINTHE → ['84477']
+  [461] SAINT-JEAN → ['84477']
+  [462] SOREL → ['84477']
+  [463] VARENNES → ['84477']
+  [464] BOUCHERVILLE → ['84477']
+  [465] STE-THERESE → ['84477']
+  [466] LONGUEUIL DESORMEAUX → ['84477']
+  [467] LONGUEUIL ROLAND-THERRIEN → ['84477']
+  [468] GREENFIELD PARK → ['84477']
+  [469] BROSSARD → ['84477']
+  [470] ST-CONSTANT → ['84477']
+  [471] REPENTIGNY → ['84477']
+  [472] JOLIETTE → ['84477']
+  [473] CHATEAUGUAY → ['84477']
+  [474] VALLEYFIELD → ['84477']
+  [475] TERREBONNE → ['84477']
+  [476] BLAINVILLE → ['84477']
+  [477] ST-EUSTACHE → ['84477']
+  [478] VAUDREUIL → ['84477']
+  [479] ST-JOVITE → ['84477']
+  [480] GATINEAU → ['84477']
+  [481] HULL → ['84477']
+  [482] HULL DU PLATEAU → ['84477']
+  [483] AYLMER → ['84477']
+  [484] CHAMPFLEURY → ['84477']
+  [488] ST-HUBERT COUSINEAU → ['84477']
+  [489] ST-CHARLES-DE-BORROMÉE → ['84477']
+  [525] ST-LIN → ['84477']
+  [526] STE-MARIE-DE-BEAUCE → ['84477']
+  [646] NICOLET → ['84477']
+  [647] SEPT-ILES → ['84477']
+  [648] CHARLESBOURG → ['84477']
+  [649] TERREBONNE OUEST → ['84477']
+  [695] RIVIÈRE-DES-PRAIRIES → ['84477']
+  [704] VAL D'OR → ['84477']
+  [705] LASALLE BL CHAMPLAIN → ['84477']
+  [706] BOISBRIAND → ['84477']
+  [713] ST-CÉSAIRE → ['84477']
+  [714] KIRKLAND → ['84477']
+  [715] STE-ANNE → ['84477']
+  [722] RIVIÈRE DU LOUP → ['84477']
+  [727] ORMSTOWN → ['84477']
+  [728] CHANDLER → ['84477']
+  [729] ST-LAURENT → ['84477']
+  [732] ST-JEAN SUR LE RICHELIEU → ['84477']
+  [737] STE-MARTHE → ['84477']
+  [747] GASPÉ → ['84477']
+  [755] LAPLAINE → ['84477']
+  [756] LACHUTE → ['84477']
+  [768] St-CANUT → ['84477']
+  [771] STE-CATHERINE-DE-LA-JACQUES-CARTIER → ['84477']
+  [772] LAPRAIRIE → ['84477']
+  [780] ROUYN-NORANDA → ['84477']
+  [786] ST-GEORGES-DE-BEAUCE → ['84477']
+  [787] STE-ANNE-DES-PRAIRIES → ['84477']
+  [810] LAVALTRIE → no new flyers
+  [812] MATANE → ['84477']
+  [813] ST-ROMUALD → ['84477']
+  [815] BAIE St-PAUL → ['84477']
+  [816] ST-SAUVEUR → ['84477']
+  [826] LAVAL - ST-ELZÉAR → ['84477']
+  [847] ST-JACQUES → ['84477']
+  [882] MONT-JOLI → ['84477']
+  [884] ST-JÉROME → ['84477']
+  [885] BEAUHARNOIS → ['84477']
+  [886] COATICOOK → ['84477']
+  [887] STE-CLAIRE → ['84477']
+  [888] PONT-ROUGE → ['84477']
+  [890] LIMBOUR → ['84477']
+  [895] ST-APOLLINAIRE → ['84477']
+  [896] BUCKINGHAM → ['84477']
+  [897] ST-NICOLAS → ['84477']
+  [900] ST-DONAT → ['84477']
+  [904] ST-HUBERT/BOUCHER → ['84477']
+  [905] MONTRÉAL (DE LORIMIER) → ['84477']
+  [906] RIMOUSKI-OUEST → ['84477']
+  [907] RIGAUD → ['84477']
+  [908] SHERBROOKE - ASCOT → ['84477']
+  [910] GREBER → ['84477']
+  [911] DUPLESSIS → ['84477']
+  [919] PINCOURT → ['84477']
+  [923] ROCK FOREST → ['84477']
+  [930] BERTHIERVILLE → ['84477']
+  [931] TÉMISCOUATA-SUR-LE-LAC → ['84477']
+
+  119 new flyer entries across 120 stores
+  1 unique new job(s) to download
+  Appended 119 rows to data/super_c/store_flyers.parquet
+New flyer entries added to store_flyers.parquet : 119
+Unique new jobs to download                     : 1
+
+Phase 2: fetching products for each new job…
+
+  [84477] store 304  (https://metrodigital-apim.azure-api.net/api/Pages/84477/304/fr/search)
+    294 products
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 1
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-31 20:53:20 UTC
+Elapsed      : 0m 22s
+
+
+Done.  Verbose log → logs/super_c/2026-12-31_verbose.log
+       Summary log → logs/super_c/2026-12-31_summary.log
+

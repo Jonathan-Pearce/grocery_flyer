@@ -1,0 +1,62 @@
+=== Freshmart Flyer Fetch — 2026-12-31 ===
+Run started : 2026-12-31 20:47:36 UTC
+
+Loaded 24 stores from data/freshmart/stores.parquet
+
+Stores loaded: 24
+Loaded store_flyers.parquet (600 publication entries)
+
+Phase 1: fetching publications per store…
+
+  [2401] Esterhazy Freshmart → ['8300231']
+  [3361] PoCo Freshmart → ['8300231']
+  [4028] Dildo Freshmart → ['8297943']
+  [4030] Warren's Store LTD → ['8297943']
+  [4032] Burton's Grocery Hardware → ['8297943']
+  [4043] Woodfors's LTD → ['8297943']
+  [4048] Yarmouth South Freshmart → ['8297943']
+  [4049] Cabot Trail Food Market R&W → ['8297943']
+  [4051] Cooper's Red & White → ['8297943']
+  [4055] Hartland Freshmart → ['8297943']
+  [4136] Neguac Freshmart → ['8297943']
+  [4148] Macpherson's Grocery R&W → ['8297943']
+  [4152] Comeauville Freshmart → ['8297943']
+  [4158] F J Shea & Sons Red &White → no new flyers
+  [4183] Grocery Cocagne Variety → no new flyers
+  [4192] Ingonish Freshmart → ['8297943']
+  [4216] Bala Freshmart → ['8297949']
+  [4227] Foster's Freshmart → ['8297949']
+  [4359] McClelland's Freshmart → no new flyers
+  [4383] North Central CO-OP → ['8297949']
+  [4693] Lansdowne Freshmart → ['8297949']
+  [4803] Bowers Freshmart → ['8297949']
+  [4804] Gordanier's Freshmart → ['8297949']
+  [4807] A & G Freshmart → no new flyers
+
+  20 new publication entries across 24 stores
+  3 unique new publication(s) to download
+  Appended 20 rows to data/freshmart/store_flyers.parquet
+New publication entries added to store_flyers.parquet: 20
+Unique new publications to download: 3
+
+Phase 2: fetching products for each new publication…
+
+  [8300231] Weekly Flyer  (2026-12-31T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    127 products
+  [8297943] Weekly Flyer  (2026-12-31T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    131 products
+  [8297949] Weekly Flyer  (2026-12-31T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    131 products
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 3
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-31 20:47:40 UTC
+Elapsed      : 0m 4s
+
+
+Done.  Verbose log → logs/freshmart/2026-12-31_verbose.log
+       Summary log → logs/freshmart/2026-12-31_summary.log
+

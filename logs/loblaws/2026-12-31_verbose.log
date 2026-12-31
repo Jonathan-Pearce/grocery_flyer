@@ -1,0 +1,88 @@
+=== Loblaws Flyer Fetch — 2026-12-31 ===
+Run started : 2026-12-31 20:44:18 UTC
+
+Loaded 50 stores from data/loblaws/stores.parquet
+
+Stores loaded: 50
+Loaded store_flyers.parquet (1501 publication entries)
+
+Phase 1: fetching publications per store…
+
+  [99] Fake Store For Testing → no new flyers
+  [1000] Loblaws - Queen Street West → ['8295700']
+  [1001] Loblaws - Liverpool Rd. → ['8295700']
+  [1003] Loblaws - Mclaughlin Road → ['8295700']
+  [1004] Loblaws - Leslie Street → ['8295700']
+  [1005] Loblaws - Bayfield Street → no new flyers
+  [1007] Loblaws - Carlton Street → ['8295700']
+  [1010] Loblaws - Yonge Street → no new flyers
+  [1011] Loblaws - Glen Erin Drive → ['8295700']
+  [1014] Loblaws - McArthur Road → ['8295700']
+  [1016] Loblaws - Wonderland Road South → ['8295700']
+  [1019] Loblaws - Bayview Village → ['8295701']
+  [1020] Loblaws - Eglinton Ave. E → ['8295700']
+  [1021] Loblaws - Musgrave Street → ['8295700']
+  [1022] Loblaws - Kent Street West → ['8295701']
+  [1023] Loblaws - Robertson Road → ['8295701']
+  [1027] Loblaws - Richmond Street North → ['8295700']
+  [1028] Loblaws - High Tech Road → ['8295700']
+  [1029] Loblaws - Dupont Street → ['8295701']
+  [1032] Loblaws - Bullock Drive → ['8295700']
+  [1035] Loblaws - Greenbank Road → ['8295700']
+  [1040] Loblaws - Princess Street → ['8295700']
+  [1050] Loblaws - Baseline Road → ['8295700']
+  [1051] Loblaws - Ogilvie Road → ['8295700']
+  [1064] Loblaws - Highway #2 → ['8295700']
+  [1066] Loblaws - The East Mall → ['8295700']
+  [1079] Loblaws - Lower Jarvis Street → ['8295701']
+  [1082] Loblaws - 1460 Merivale Road → ['8295700']
+  [1083] Loblaws - Midland Ave → ['8295700']
+  [1090] Loblaws - Lakeshore Road West → ['8295700']
+  [1092] Loblaws - Redway Road → ['8295701']
+  [1095] Loblaws - Isabella Street → ['8295700']
+  [1099] Loblaws - Dundas Street West → ['8295701']
+  [1114] Loblaws - Earl Grey Drive → ['8295700']
+  [1127] Loblaws - Hurontario Street → ['8295700']
+  [1132] Loblaws - Carling Avenue → ['8295700']
+  [1142] Loblaws City Market- St. Clair Avenue East → ['8295700']
+  [1154] Loblaws - Dundas Street West → no new flyers
+  [1155] Loblaws - Moore Avenue → ['8295700']
+  [1170] Loblaws - Rideau Street → ['8295700']
+  [1174] Loblaws - 270 The Kingsway → ['8295700']
+  [1179] Loblaws - Broadview Ave → no new flyers
+  [1188] Loblaws - Bank Street → ['8295700']
+  [1194] Loblaws - Yonge Street → ['8295700']
+  [1212] Loblaws - St. Clair Ave West → ['8295701']
+  [1424] Loblaws- Lakeshore/Bathurst → ['8300634']
+  [1789] Squamish YIG (W) → no new flyers
+  [1790] Loblaws City Market → no new flyers
+  [1822] Loblaws City Market - Sage Hill → no new flyers
+  [1872] Lonsdale City Market → no new flyers
+
+  41 new publication entries across 50 stores
+  3 unique new publication(s) to download
+  Appended 41 rows to data/loblaws/store_flyers.parquet
+New publication entries added to store_flyers.parquet: 41
+Unique new publications to download: 3
+
+Phase 2: fetching products for each new publication…
+
+  [8295700] Weekly Flyer  (2026-12-30T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    217 products
+  [8295701] Weekly Flyer  (2026-12-30T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    229 products
+  [8300634] Weekly Flyer  (2026-12-30T00:00:00-05:00 → 2027-01-06T23:59:59-05:00)
+    102 products
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 3
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-31 20:44:27 UTC
+Elapsed      : 0m 9s
+
+
+Done.  Verbose log → logs/loblaws/2026-12-31_verbose.log
+       Summary log → logs/loblaws/2026-12-31_summary.log
+

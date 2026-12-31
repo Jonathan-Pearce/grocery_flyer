@@ -1,0 +1,167 @@
+=== Metro Ontario Flyer Fetch — 2026-12-31 ===
+Run started : 2026-12-31 20:51:56 UTC
+
+Loaded 133 stores from data/metro/stores.parquet
+
+Stores loaded: 133
+Loaded store_flyers.parquet (6419 flyer entries)
+
+Phase 1: fetching flyer listings per store…
+
+  [2] #767 Metro Henderson → ['84574']
+  [7] #314 Arnprior (Daniel) → ['84574']
+  [8] #135 Barrie (Bayfield) → ['84574']
+  [10] #453 Bowmanville (King) → ['84574']
+  [13] #425 Brampton (Main S) → ['84574']
+  [14] #360 Brampton (Heartlake Town Centre) → ['84574']
+  [21] #905 Cobourg (Elgin) → ['84574']
+  [25] #401 North York (Sheppard/Bathurst) → ['84574']
+  [26] #102 Dundas (Dundas Valley) → ['84574']
+  [28] #748 Etobicoke (Royal York) → ['84574']
+  [31] #704 Etobicoke (Lloyd Manor) → ['84574']
+  [32] #702 Etobicoke (Cloverdale) → ['84574']
+  [34] #159 Gananoque (King) → ['84574']
+  [41] #235 Hamilton (Centre Mall on Barton) → ['84574']
+  [43] #229 Hamilton (King Rose Place) → ['84574']
+  [49] #208 Hamilton (Fennell) → ['84574']
+  [52] #193 Huntsville (King William) → ['84574']
+  [55] #152 Kingston (Barrie) → ['84574']
+  [57] #170 Kingston (Gardiners) → ['84574']
+  [63] #199 London (Clarke Side Rd) → ['84574']
+  [64] #247 Metro Cherryhill → no new flyers
+  [69] #332 Milton (Louis St Laurent) → ['84574']
+  [71] #461 Mississauga (Mississauga Valley/Hurontario) → ['84574']
+  [74] #073 Mississauga (Lakeshore) → no new flyers
+  [76] #728 Mississauga (Meadowvale Town Centre) → ['84574']
+  [78] #161 Napanee (Alkenbrack) → ['84574']
+  [80] #771 Newmarket (Yonge/Mulock) → ['84574']
+  [82] #493 North York (Wilson/Keele) → ['84574']
+  [84] #780 North York (York Mills Centre) → ['84574']
+  [85] #052 North York (Bathurst) → ['84574']
+  [87] #786 North York (Shops at Don Mills) → ['84574']
+  [88] #334 Metro Rebecca Street → ['84574']
+  [89] #214 Oakville (Oakville Town Centre) → ['84574']
+  [91] #331 Orangeville (First) → ['84574']
+  [95] #109 Oshawa (Taunton) → ['84574']
+  [98] #245 Ottawa (Hunt Club Centre) → ['84574']
+  [99] #179 Owen Sound (Second) → ['84574']
+  [103] #204 Peterborough (Chemong Rd) → ['84574']
+  [104] #853 Metro Amberlea → ['84574']
+  [105] #153 Picton (Main) → ['84574']
+  [109] #364 Sarnia (Exmouth) → ['84574']
+  [110] #181 Sault Ste Marie (Market Mall) → ['84574']
+  [111] #038 Scarborough (Port Union) → ['84574']
+  [112] #804 Scarborough (Bridlewood Mall) → ['84574']
+  [113] #800 Scarborough (Eglinton Square) → ['84574']
+  [121] #197 St Catharines (Lakeshore) → ['84574']
+  [123] #137 St Thomas (Wellington) → ['84574']
+  [127] #424 Thunder Bay (Arthur/Hwy 61) → ['84574']
+  [128] #422 Thunder Bay (Arthur/James) → ['84574']
+  [129] #124 Tillsonburg (Broadway) → ['84574']
+  [130] #201 Timmins (Algonquin) → ['84574']
+  [134] #750 Metro Keele & Lawrence → ['84574']
+  [135] #752 Toronto (Yonge Eglinton Centre) → ['84574']
+  [137] #079 Toronto (Yonge/Lawrence) → ['84574']
+  [138] #742 Toronto (Bloor/Spadina) → ['84574']
+  [139] #063 Toronto (College Park) → ['84574']
+  [140] #758 Toronto (Bayview/Eglinton) → ['84574']
+  [141] #442 Toronto (College/Shaw) → ['84574']
+  [144] #759 Toronto (Gould) → ['84574']
+  [151] #141 Metro Central → ['84574']
+  [152] #147 Metro Riverside → ['84574']
+  [153] #720 Toronto (Liberty Village) → ['84574']
+  [157] #490 Metro Upper Middle → ['84574']
+  [159] #118 London (Adelaide Centre) → ['84574']
+  [165] #404 Belleville (N Front) → ['84574']
+  [167] #798 Metro Davis Drive → ['84574']
+  [171] #139 Metro Banwell → ['84574']
+  [179] #119 Metro Byron Village → ['84574']
+  [183] #240 Sarnia (Sarnia Centre) → ['84574']
+  [187] #475 Scarborough (Ellesmere/Victoria Park) → ['84574']
+  [190] #395 Sault Ste Marie (Churchill Plaza) → ['84574']
+  [193] #035 Scarborough (Kennedy Commons) → ['84574']
+  [198] #712 North York (Church/Finch) → no new flyers
+  [199] #083 Brampton (Trinity Commons) → ['84574']
+  [201] #084 Burlington (Appleby) → ['84574']
+  [206] #719 Toronto (Stockyards) → ['84574']
+  [210] #717 Mississauga (Sheridan Mall) → ['84574']
+  [214] #202 Sault Ste Marie (Northern) → ['84574']
+  [215] #495 Brampton (Bramalea City Centre.) → ['84574']
+  [229] #037 Toronto (Danforth) → ['84574']
+  [234] #854 Mississauga (Derry/10th Line) → ['84574']
+  [236] #808 Scarborough (Eglinton/Markham) → ['84574']
+  [241] #325 Brantford (St Paul) → ['84574']
+  [245] #399 North Bay (Lakeshore) → ['84574']
+  [247] #150 London (Wellington) → ['84574']
+  [249] #125 Whitby (Thickson/Taunton) → ['84574']
+  [257] #055 Metro Stone Road → ['84574']
+  [261] #132 Trenton (Quinte) → ['84574']
+  [263] #026 Stouffville (Main) → ['84574']
+  [265] #178 Collingwood (First) → ['84574']
+  [267] #421 Thunder Bay (River) → ['84574']
+  [273] #479 Orillia (Front St. Mall) → ['84574']
+  [275] #106 Whitby (Thickson/Hwy 2) → ['84574']
+  [281] #062 Metro Front Street → ['84574']
+  [286] #046 Mississauga (Southdown) → ['84574']
+  [327] #140 Georgetown (Mountainview) → ['84574']
+  [340] #205 Whitby (Whitby Shores Plaza) → ['84574']
+  [492] #249 Kanata (March Rd) → ['84574']
+  [494] #251 Nepean (Greenbank Square) → ['84574']
+  [495] #252 Metro Southgate → no new flyers
+  [496] #253 Gloucester (Ogilvie Square) → ['84574']
+  [497] #243 Ottawa (Lincoln Heights) → ['84574']
+  [498] #255 Metro Island Park → ['84574']
+  [499] #256 Metro Chapman Mills → ['84574']
+  [501] #258 Sudbury (Lasalle Blvd) → ['84574']
+  [502] #259 Sturgeon Falls (Front) → ['84574']
+  [503] #260 Orleans (Convent Glen Market) → ['84574']
+  [504] #261 Metro Beechwood → ['84574']
+  [506] #263 Metro Elmvale → ['84574']
+  [507] #264 Gloucester (Blackburn) → ['84574']
+  [508] #265 Metro Cumberland → ['84574']
+  [509] #266 Kingston (Bayridge) → ['84574']
+  [510] #267 Nepean (Stafford) → ['84574']
+  [511] #269 Brockville (King) → ['84574']
+  [514] #272 Ottawa (Merivale/Viewmount) → ['84574']
+  [515] #273 Casselman (Richer Circle) → ['84574']
+  [516] #275 Metro Fallingbrook → ['84574']
+  [517] GLEBE 428 → ['84574']
+  [518] VAL CARON 430 → ['84574']
+  [519] BARRY'S BAY → ['84574']
+  [520] PERTH 990 → ['84574']
+  [521] RENFREW MARKET 898 → ['84574']
+  [529] #703 Ajax (Salem) → ['84574']
+  [774] #065 Metro Humber Bay Park → ['84574']
+  [806] PEMBROKE 426 → ['84574']
+  [825] #772 Metro West Queen West → ['84574']
+  [827] #136 Metro Devonshire Mall → ['84574']
+  [835] #215 Winona (Winona Crossing) → ['84574']
+  [848] #21 Bathurst & Steeles → ['84574']
+  [851] #246 Kanata (Cope Dr.) → ['84574']
+  [893] #32 Niagara Falls → ['84574']
+  [903] #244 Rideau → ['84574']
+  [913] #145 South Barrie → ['84574']
+
+  129 new flyer entries across 133 stores
+  1 unique new job(s) to download
+  Appended 129 rows to data/metro/store_flyers.parquet
+New flyer entries added to store_flyers.parquet : 129
+Unique new jobs to download                     : 1
+
+Phase 2: fetching products for each new job…
+
+  [84574] store 2  (https://metrodigital-apim.azure-api.net/api/Pages/84574/2/en/search)
+    411 products
+
+── Phase 2 results ──────────────────────────────────────────────────
+  Downloaded : 1
+  Skipped    : 0  (file already existed)
+  Errors     : 0
+
+Run completed: 2026-12-31 20:52:23 UTC
+Elapsed      : 0m 27s
+
+
+Done.  Verbose log → logs/metro/2026-12-31_verbose.log
+       Summary log → logs/metro/2026-12-31_summary.log
+
